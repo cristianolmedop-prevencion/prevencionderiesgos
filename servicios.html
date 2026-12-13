@@ -1,0 +1,1467 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios | Prevención Smart · Asesoría en Prevención de Riesgos en Chile</title>
+  <meta name="description" content="Servicios de prevención de riesgos en Chile: asesoría externa mensual a empresas, seguridad en condominios (Ley 21.442), inspecciones, Decreto 44, Protocolos MINSAL, RIOHS, Ley Karin y Subcontratación.">
+  <meta name="author" content="Cristian Andrés Olmedo Pimentel - Prevención Smart">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Servicios | Prevención Smart · Prevención de Riesgos en Chile">
+  <meta property="og:description" content="Soluciones preventivas aplicadas a la operación: planes mensuales, condominios, inspecciones, D.S. N° 44 y Protocolos MINSAL.">
+  <meta property="og:image" content="https://www.prevencionsmart.cl/images/Logo%20Fondo%20Claro.jpg">
+  <meta property="og:url" content="https://www.prevencionsmart.cl/servicios.html">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="/images/Logo%20Favicon.jpg">
+  <link rel="apple-touch-icon" href="/images/Logo%20Favicon.jpg">
+
+  <!-- Tipografía corporativa -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    function fixImg(img, filename) {
+      var enc = encodeURIComponent(filename);
+      var fallbacks = [
+        'images/' + enc,
+        '/images/' + filename,
+        'https://raw.githubusercontent.com/cristianolmedop-prevencion/prevencionderiesgos/main/images/' + enc
+      ];
+      var step = parseInt(img.getAttribute('data-fb-step') || '0', 10);
+      if (step < fallbacks.length) {
+        img.setAttribute('data-fb-step', String(step + 1));
+        img.src = fallbacks[step];
+      }
+    }
+
+    function fixBannerImg(img) {
+      var candidates = [
+        'images/Banner%20Servicios.jpg',
+        '/images/banner-servicios.jpg',
+        'images/banner-servicios.jpg',
+        '/images/Banner%20Servicios.jpeg',
+        '/images/banner-servicios.jpeg',
+        '/images/Banner%20Servicios.png',
+        '/images/banner-servicios.png',
+        '/images/servicios.jpg',
+        'https://raw.githubusercontent.com/cristianolmedop-prevencion/prevencionderiesgos/main/images/Banner%20Servicios.jpg',
+        'https://raw.githubusercontent.com/cristianolmedop-prevencion/prevencionderiesgos/main/images/banner-servicios.jpg'
+      ];
+      var step = parseInt(img.getAttribute('data-fb-step') || '0', 10);
+      if (step < candidates.length) {
+        img.setAttribute('data-fb-step', String(step + 1));
+        img.src = candidates[step];
+      } else {
+        img.style.display = 'none';
+        var fallback = document.getElementById('banner-fallback');
+        if (fallback) fallback.style.display = 'flex';
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --navy-950: #071324;
+      --navy-900: #0B1D36;
+      --navy-800: #132C4E;
+      --navy-700: #1D4273;
+      --slate-700: #334155;
+      --slate-600: #475569;
+      --slate-200: #E2E8F0;
+      --slate-100: #F1F5F9;
+      --surface-bg: #F8FAFC;
+      --white: #FFFFFF;
+      --safety-yellow: #F4B400;
+      --safety-yellow-hover: #DDA200;
+      --whatsapp-green: #25D366;
+      --whatsapp-hover: #1EBE5D;
+      --radius: 6px;
+      --shadow-sm: 0 2px 8px rgba(11, 29, 54, 0.06);
+      --shadow-md: 0 10px 28px rgba(11, 29, 54, 0.10);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--slate-700);
+      background-color: var(--white);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--navy-900);
+      line-height: 1.22;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ==================== TOP BAR ==================== */
+    .top-bar {
+      background-color: var(--navy-950);
+      color: #CBD5E1;
+      font-size: 0.8125rem;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .top-bar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .top-bar-links a {
+      font-weight: 600;
+      color: #E2E8F0;
+    }
+
+    .top-bar-links a:hover {
+      color: var(--safety-yellow);
+    }
+
+    /* ==================== HEADER UNIFORME ==================== */
+    .site-header {
+      background-color: var(--white);
+      border-bottom: 1px solid var(--slate-200);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 82px;
+      gap: 24px;
+    }
+
+    .brand-logo img {
+      height: 56px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .main-nav ul {
+      display: flex;
+      list-style: none;
+      gap: 30px;
+    }
+
+    .main-nav a {
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--navy-900);
+      padding: 8px 0;
+      position: relative;
+      transition: color 0.2s ease;
+    }
+
+    .main-nav a:hover,
+    .main-nav a.active {
+      color: var(--navy-700);
+    }
+
+    .main-nav a.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 3px;
+      background-color: var(--safety-yellow);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    /* ==================== BOTONES ==================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 13px 24px;
+      border-radius: var(--radius);
+      transition: all 0.2s ease;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+    }
+
+    .btn-sm {
+      padding: 9px 18px;
+      font-size: 0.875rem;
+    }
+
+    .btn-primary {
+      background-color: var(--navy-900);
+      color: var(--white);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--navy-800);
+    }
+
+    .btn-accent {
+      background-color: var(--safety-yellow);
+      color: var(--navy-950);
+      font-weight: 700;
+    }
+
+    .btn-accent:hover {
+      background-color: var(--safety-yellow-hover);
+    }
+
+    /* ==================== HERO SERVICIOS + BANNER HORIZONTAL ==================== */
+    .services-hero {
+      background: linear-gradient(180deg, var(--surface-bg) 0%, var(--white) 100%);
+      padding: 56px 0 64px;
+      border-bottom: 1px solid var(--slate-200);
+    }
+
+    .services-hero-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .badge-kicker {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--navy-900);
+      background-color: rgba(11, 29, 54, 0.08);
+      border-left: 3px solid var(--safety-yellow);
+      padding: 5px 12px;
+      margin-bottom: 16px;
+    }
+
+    .services-hero-text h1 {
+      font-size: clamp(1.9rem, 3.2vw, 2.55rem);
+      font-weight: 800;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    .services-hero-text p {
+      font-size: 1.05rem;
+      color: var(--slate-600);
+      margin-bottom: 24px;
+    }
+
+    .hero-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .highlight-pill {
+      background-color: var(--white);
+      border: 1px solid var(--slate-200);
+      color: var(--navy-900);
+      font-size: 0.83rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 4px;
+    }
+
+    /* Contenedor exacto 16:9 horizontal para el Banner de Servicios */
+    .services-banner-frame {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background-color: var(--navy-900);
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--slate-200);
+      box-shadow: var(--shadow-md);
+      position: relative;
+    }
+
+    .services-banner-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    /* Respaldo visual corporativo si aún no se sube la foto del banner */
+    .banner-fallback {
+      display: none;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, var(--navy-950) 0%, var(--navy-800) 100%);
+      color: var(--white);
+      padding: 28px;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .banner-fallback::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+      background-size: 20px 20px;
+      pointer-events: none;
+    }
+
+    .banner-fallback-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .banner-fallback-tag {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--safety-yellow);
+      background-color: rgba(244, 180, 0, 0.14);
+      padding: 5px 10px;
+      border-radius: 4px;
+    }
+
+    .banner-fallback-body {
+      position: relative;
+      z-index: 1;
+    }
+
+    .banner-fallback-body strong {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(1.15rem, 2vw, 1.45rem);
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+
+    .banner-fallback-body span {
+      font-size: 0.88rem;
+      color: #CBD5E1;
+    }
+
+    /* ==================== GRILLA DE SERVICIOS (3 PC / 2 MÓVIL) ==================== */
+    .services-section {
+      padding: 72px 0 84px;
+      border-bottom: 1px solid var(--slate-200);
+    }
+
+    .section-header {
+      max-width: 720px;
+      margin-bottom: 44px;
+    }
+
+    .section-kicker {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--navy-700);
+      margin-bottom: 8px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.6rem, 2.6vw, 2.15rem);
+      margin-bottom: 10px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 26px;
+      align-items: start;
+    }
+
+    .service-card {
+      background-color: var(--white);
+      border: 1px solid var(--slate-200);
+      border-top: 3px solid var(--navy-900);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-card:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateY(-2px);
+    }
+
+    .service-card.is-open {
+      border-top-color: var(--safety-yellow);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Loguito representativo HTML/SVG por servicio */
+    .service-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .service-icon-box {
+      width: 50px;
+      height: 50px;
+      border-radius: 8px;
+      background-color: var(--navy-900);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(11, 29, 54, 0.14);
+    }
+
+    .service-icon-box::after {
+      content: "";
+      position: absolute;
+      bottom: -3px;
+      right: -3px;
+      width: 13px;
+      height: 13px;
+      border-radius: 3px;
+      background-color: var(--safety-yellow);
+      border: 2px solid var(--white);
+    }
+
+    .service-icon-box svg {
+      width: 24px;
+      height: 24px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.9;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .service-tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--navy-700);
+      background-color: var(--surface-bg);
+      border: 1px solid var(--slate-200);
+      padding: 4px 9px;
+      border-radius: 4px;
+      text-align: right;
+    }
+
+    .service-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+    }
+
+    .service-summary {
+      font-size: 0.92rem;
+      color: var(--slate-600);
+      margin-bottom: 20px;
+    }
+
+    /* Botón Ver más / Cerrar */
+    .service-toggle-btn {
+      margin-top: auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      background-color: var(--surface-bg);
+      border: 1px solid var(--slate-200);
+      color: var(--navy-900);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 10px 14px;
+      border-radius: var(--radius);
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .service-card:hover .service-toggle-btn {
+      border-color: var(--navy-900);
+    }
+
+    .service-card.is-open .service-toggle-btn {
+      background-color: var(--navy-900);
+      border-color: var(--navy-900);
+      color: var(--white);
+    }
+
+    .toggle-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background-color: rgba(11, 29, 54, 0.08);
+      font-size: 1rem;
+      line-height: 1;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .service-card.is-open .toggle-icon {
+      background-color: var(--safety-yellow);
+      color: var(--navy-950);
+    }
+
+    /* Contenido desplegable */
+    .service-details {
+      display: none;
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid var(--slate-200);
+      animation: fadeSlide 0.22s ease-out;
+    }
+
+    .service-card.is-open .service-details {
+      display: block;
+    }
+
+    @keyframes fadeSlide {
+      from {
+        opacity: 0;
+        transform: translateY(-4px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .details-title {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--navy-700);
+      margin-bottom: 10px;
+    }
+
+    .service-list {
+      list-style: none;
+      margin-bottom: 16px;
+    }
+
+    .service-list li {
+      font-size: 0.88rem;
+      color: var(--slate-700);
+      padding-left: 16px;
+      position: relative;
+      margin-bottom: 8px;
+      line-height: 1.48;
+    }
+
+    .service-list li::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 1px;
+      background-color: var(--safety-yellow);
+      position: absolute;
+      left: 0;
+      top: 7px;
+    }
+
+    .service-quote-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .service-quote-link:hover {
+      color: var(--navy-700);
+    }
+
+    /* ==================== MODALIDADES DE TRABAJO ==================== */
+    .modes-section {
+      padding: 68px 0;
+      background-color: var(--surface-bg);
+      border-bottom: 1px solid var(--slate-200);
+    }
+
+    .modes-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+    }
+
+    .mode-box {
+      background-color: var(--white);
+      border: 1px solid var(--slate-200);
+      border-left: 4px solid var(--navy-900);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .mode-box h3 {
+      font-size: 1.08rem;
+      margin-bottom: 8px;
+    }
+
+    .mode-box p {
+      font-size: 0.9rem;
+      color: var(--slate-600);
+    }
+
+    /* ==================== CTA BANNER ==================== */
+    .cta-banner {
+      background-color: var(--navy-900);
+      color: var(--white);
+      padding: 60px 0;
+    }
+
+    .cta-banner-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+
+    .cta-banner h2 {
+      color: var(--white);
+      font-size: clamp(1.45rem, 2.4vw, 1.95rem);
+      margin-bottom: 8px;
+      max-width: 680px;
+    }
+
+    .cta-banner p {
+      color: #CBD5E1;
+    }
+
+    /* ==================== FOOTER UNIFORME ==================== */
+    .site-footer {
+      background-color: var(--navy-950);
+      color: #CBD5E1;
+      padding: 64px 0 30px;
+      font-size: 0.92rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 0.8fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 44px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-logo {
+      height: 56px;
+      width: auto;
+      margin-bottom: 16px;
+      object-fit: contain;
+    }
+
+    .footer-col h4 {
+      color: var(--white);
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    .footer-col ul {
+      list-style: none;
+    }
+
+    .footer-col li {
+      margin-bottom: 10px;
+    }
+
+    .footer-col a:hover {
+      color: var(--safety-yellow);
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 0.85rem;
+      color: #94A3B8;
+    }
+
+    .footer-legal-btn {
+      background: none;
+      border: none;
+      font-family: inherit;
+      font-size: 0.85rem;
+      color: #E2E8F0;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      cursor: pointer;
+    }
+
+    .footer-legal-btn:hover {
+      color: var(--safety-yellow);
+    }
+
+    /* ==================== WHATSAPP FLOTANTE ==================== */
+    .whatsapp-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 150;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background-color: var(--whatsapp-green);
+      color: #FFFFFF;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 12px 18px;
+      border-radius: 50px;
+      box-shadow: 0 8px 22px rgba(7, 19, 36, 0.25);
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .whatsapp-float:hover {
+      background-color: var(--whatsapp-hover);
+      transform: translateY(-2px);
+    }
+
+    .whatsapp-float svg {
+      width: 22px;
+      height: 22px;
+      fill: currentColor;
+      flex-shrink: 0;
+    }
+
+    /* ==================== MODAL AVISO DE PRIVACIDAD ==================== */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(7, 19, 36, 0.72);
+      z-index: 200;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.is-open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: var(--white);
+      color: var(--slate-700);
+      max-width: 680px;
+      width: 100%;
+      max-height: 85vh;
+      overflow-y: auto;
+      border-radius: var(--radius);
+      padding: 32px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--slate-200);
+    }
+
+    .modal-close {
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      cursor: pointer;
+      color: var(--navy-900);
+      line-height: 1;
+    }
+
+    .modal-box p {
+      margin-bottom: 12px;
+      font-size: 0.94rem;
+    }
+
+    /* ==================== RESPONSIVE (2 COLUMNAS EN TELÉFONO) ==================== */
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      flex-direction: column;
+      gap: 5px;
+      padding: 6px;
+    }
+
+    .menu-toggle span {
+      width: 24px;
+      height: 2.5px;
+      background-color: var(--navy-900);
+      display: block;
+    }
+
+    @media (max-width: 960px) {
+      .services-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      /* Pasa de 3 columnas (PC) a 2 columnas (Tablets y Teléfonos) */
+      .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      .modes-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .top-bar {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: flex;
+      }
+
+      .main-nav {
+        display: none;
+        position: absolute;
+        top: 82px;
+        left: 0;
+        right: 0;
+        background-color: var(--white);
+        border-bottom: 1px solid var(--slate-200);
+        padding: 20px 24px;
+      }
+
+      .main-nav.is-open {
+        display: block;
+      }
+
+      .main-nav ul {
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .whatsapp-float span {
+        display: none;
+      }
+
+      .whatsapp-float {
+        padding: 14px;
+        border-radius: 50%;
+      }
+    }
+
+    /* Ajuste fino para que las 2 columnas luzcan limpias en pantallas de teléfono */
+    @media (max-width: 600px) {
+      .container {
+        padding: 0 14px;
+      }
+
+      .services-section {
+        padding: 48px 0 60px;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .service-card {
+        padding: 16px 13px;
+      }
+
+      .service-card-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        margin-bottom: 12px;
+      }
+
+      .service-icon-box {
+        width: 40px;
+        height: 40px;
+      }
+
+      .service-icon-box svg {
+        width: 20px;
+        height: 20px;
+      }
+
+      .service-tag {
+        font-size: 0.67rem;
+        padding: 3px 7px;
+        text-align: left;
+      }
+
+      .service-card h3 {
+        font-size: 0.95rem;
+        line-height: 1.26;
+        margin-bottom: 8px;
+      }
+
+      .service-summary {
+        font-size: 0.8rem;
+        line-height: 1.44;
+        margin-bottom: 14px;
+      }
+
+      .service-toggle-btn {
+        padding: 8px 10px;
+        font-size: 0.8rem;
+      }
+
+      .toggle-icon {
+        width: 18px;
+        height: 18px;
+        font-size: 0.9rem;
+      }
+
+      .service-details {
+        margin-top: 12px;
+        padding-top: 12px;
+      }
+
+      .details-title {
+        font-size: 0.7rem;
+        margin-bottom: 8px;
+      }
+
+      .service-list li {
+        font-size: 0.78rem;
+        line-height: 1.42;
+        padding-left: 12px;
+        margin-bottom: 7px;
+      }
+
+      .service-list li::before {
+        width: 5px;
+        height: 5px;
+        top: 6px;
+      }
+
+      .service-quote-link {
+        font-size: 0.78rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div>
+        <span>Prevención de Riesgos en Chile · D.S. N° 44 · Ley 21.442 · Protocolos MINSAL</span>
+      </div>
+      <div class="top-bar-links">
+        <a href="/contacto.html">Canales de contacto →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER UNIFORME (PÁGINAS SEPARADAS) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/index.html" class="brand-logo" aria-label="Ir a Inicio Prevención Smart">
+        <img src="/images/Logo%20Fondo%20Claro.jpg"
+             onerror="fixImg(this, 'Logo Fondo Claro.jpg')"
+             alt="Prevención Smart - prevencionsmart.cl">
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="/index.html">Inicio</a></li>
+          <li><a href="/nosotros.html">Nosotros</a></li>
+          <li><a href="/servicios.html" class="active">Servicios</a></li>
+          <li><a href="/actualidad.html">Actualidad</a></li>
+          <li><a href="/contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="/contacto.html" class="btn btn-primary btn-sm">Cotizar asesoría</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- CABECERA DE SERVICIOS + ESPACIO BANNER HORIZONTAL -->
+    <section class="services-hero">
+      <div class="container services-hero-grid">
+        <div class="services-hero-text">
+          <span class="badge-kicker">Servicios · Soluciones Aplicadas</span>
+          <h1>Gestión preventiva externa para operar con seguridad, orden y respaldo legal.</h1>
+          <p>Diseñamos planes mensuales para empresas, inspecciones técnicas en terreno y acompañamiento especializado para condominios y proyectos, alineados a la realidad operativa de cada organización.</p>
+          <div class="hero-highlights">
+            <span class="highlight-pill">Planes Mensuales Empresas</span>
+            <span class="highlight-pill">Condominios Ley 21.442</span>
+            <span class="highlight-pill">Decreto Supremo N° 44</span>
+            <span class="highlight-pill">Inspecciones y MINSAL</span>
+          </div>
+        </div>
+
+        <!-- ESPACIO PARA IMAGEN BANNER HORIZONTAL (Sube "Banner Servicios.jpg" o "banner-servicios.jpg" a /images/) -->
+        <div class="services-banner-frame">
+          <img src="/images/Banner%20Servicios.jpg"
+               onerror="fixBannerImg(this)"
+               alt="Servicios de Prevención de Riesgos - Prevención Smart"
+               loading="eager">
+
+          <div class="banner-fallback" id="banner-fallback">
+            <div class="banner-fallback-top">
+              <span class="banner-fallback-tag">Prevención Smart · Chile</span>
+              <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#F4B400" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="M9 12l2 2 4-4"/>
+              </svg>
+            </div>
+            <div class="banner-fallback-body">
+              <strong>Prevención Externalizada y Control en Terreno</strong>
+              <span>Respaldo técnico y normativo ante SEREMI de Salud, Dirección del Trabajo y mandantes.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOQUES INTERACTIVOS DE SERVICIOS (3 COLUMNAS PC / 2 COLUMNAS TELÉFONO) -->
+    <section class="services-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Nuestras líneas de servicio</span>
+          <h2>Soluciones estructuradas a la medida de tu organización</h2>
+          <p>Selecciona cualquier bloque para desplegar el alcance técnico detallado de cada servicio.</p>
+        </div>
+
+        <div class="services-grid">
+
+          <!-- SERVICIO 1: ASESORÍA EXTERNA Y PLANES MENSUALES -->
+          <article class="service-card">
+            <div class="service-card-top">
+              <div class="service-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                </svg>
+              </div>
+              <span class="service-tag">Empresas · Mensual</span>
+            </div>
+            <h3>Asesoría Externa y Planes Mensuales</h3>
+            <p class="service-summary">Prevención de riesgos externalizada continua para empresas que requieren mantener su operación segura y al día todo el año.</p>
+
+            <button type="button" class="service-toggle-btn" aria-expanded="false">
+              <span class="toggle-label">Ver más</span>
+              <span class="toggle-icon" aria-hidden="true">+</span>
+            </button>
+
+            <div class="service-details">
+              <span class="details-title">Alcance del servicio:</span>
+              <ul class="service-list">
+                <li>Programa preventivo anual con visitas técnicas mensuales programadas.</li>
+                <li>Gestión integral de disposiciones legales de la Ley N° 16.744.</li>
+                <li>Conformación y asesoría continua a Comités Paritarios (CPHS).</li>
+                <li>Capacitaciones integrales, charlas operativas y Obligación de Informar.</li>
+                <li>Reportes ejecutivos de cumplimiento y seguimiento de mejoras.</li>
+              </ul>
+              <a href="/contacto.html" class="service-quote-link">Cotizar plan mensual →</a>
+            </div>
+          </article>
+
+          <!-- SERVICIO 2: SEGURIDAD Y ACOMPAÑAMIENTO A CONDOMINIOS -->
+          <article class="service-card">
+            <div class="service-card-top">
+              <div class="service-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="4" y="2" width="16" height="20" rx="2" ry="2"/>
+                  <path d="M9 22v-4h6v4"/>
+                  <path d="M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/>
+                </svg>
+              </div>
+              <span class="service-tag">Ley N° 21.442</span>
+            </div>
+            <h3>Seguridad Integral para Condominios</h3>
+            <p class="service-summary">Acompañamiento técnico a administraciones y comités de edificios en planes de emergencia, seguridad laboral y prevención.</p>
+
+            <button type="button" class="service-toggle-btn" aria-expanded="false">
+              <span class="toggle-label">Ver más</span>
+              <span class="toggle-icon" aria-hidden="true">+</span>
+            </button>
+
+            <div class="service-details">
+              <span class="details-title">Alcance del servicio:</span>
+              <ul class="service-list">
+                <li>Elaboración y actualización anual de Planes de Emergencia (Ley 21.442).</li>
+                <li>Confección de planos de evacuación y catastro de redes contra incendio.</li>
+                <li>Inspección de salas de bombas, calderas, extintores y vías de escape.</li>
+                <li>Capacitación práctica a conserjes, mayordomos y personal del edificio.</li>
+                <li>Coordinación de simulacros y planes de reducción de riesgo de desastres.</li>
+              </ul>
+              <a href="/contacto.html" class="service-quote-link">Consultar para comunidad →</a>
+            </div>
+          </article>
+
+          <!-- SERVICIO 3: INSPECCIONES TÉCNICAS Y CONTROL EN TERRENO -->
+          <article class="service-card">
+            <div class="service-card-top">
+              <div class="service-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M9 11l3 3L22 4"/>
+                  <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+                </svg>
+              </div>
+              <span class="service-tag">Terreno · MIPER</span>
+            </div>
+            <h3>Inspecciones y Detección de Peligros</h3>
+            <p class="service-summary">Identificamos condiciones críticas en terreno y definimos controles prácticos antes de que deriven en accidentes o multas.</p>
+
+            <button type="button" class="service-toggle-btn" aria-expanded="false">
+              <span class="toggle-label">Ver más</span>
+              <span class="toggle-icon" aria-hidden="true">+</span>
+            </button>
+
+            <div class="service-details">
+              <span class="details-title">Alcance del servicio:</span>
+              <ul class="service-list">
+                <li>Matrices de Identificación de Peligros y Evaluación de Riesgos (MIPER).</li>
+                <li>Procedimientos de Trabajo Seguro (PTS) y Análisis Seguro de Trabajo (AST).</li>
+                <li>Diagnóstico, selección técnica y control de recambio de EPP.</li>
+                <li>Catastro e implementación de señalética de seguridad y advertencia.</li>
+                <li>Verificación de condiciones sanitarias y ambientales (D.S. N° 594).</li>
+              </ul>
+              <a href="/contacto.html" class="service-quote-link">Solicitar inspección →</a>
+            </div>
+          </article>
+
+          <!-- SERVICIO 4: IMPLEMENTACIÓN DECRETO SUPREMO N° 44 -->
+          <article class="service-card">
+            <div class="service-card-top">
+              <div class="service-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="M12 8v4"/>
+                  <path d="M12 16h.01"/>
+                </svg>
+              </div>
+              <span class="service-tag">D.S. N° 44 · SST</span>
+            </div>
+            <h3>Implementación del Decreto 44</h3>
+            <p class="service-summary">Aterrizamos las exigencias del nuevo Decreto Supremo N° 44 en la operación real de tu empresa con trazabilidad completa.</p>
+
+            <button type="button" class="service-toggle-btn" aria-expanded="false">
+              <span class="toggle-label">Ver más</span>
+              <span class="toggle-icon" aria-hidden="true">+</span>
+            </button>
+
+            <div class="service-details">
+              <span class="details-title">Alcance del servicio:</span>
+              <ul class="service-list">
+                <li>Diagnóstico de brechas y adecuación íntegra al Decreto Supremo N° 44.</li>
+                <li>Diseño e implementación de Sistemas de Gestión SST (base ISO 45001).</li>
+                <li>Protocolos de actuación e investigación de accidentes graves y fatales.</li>
+                <li>Levantamiento de observaciones ante SEREMI de Salud e Inspección (DT).</li>
+                <li>Evidencia ordenada y auditable frente a fiscalizaciones laborales.</li>
+              </ul>
+              <a href="/contacto.html" class="service-quote-link">Consultar implementación →</a>
+            </div>
+          </article>
+
+          <!-- SERVICIO 5: GESTIÓN DOCUMENTAL, RIOHS Y LEY KARIN -->
+          <article class="service-card">
+            <div class="service-card-top">
+              <div class="service-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <line x1="16" y1="13" x2="8" y2="13"/>
+                  <line x1="16" y1="17" x2="8" y2="17"/>
+                </svg>
+              </div>
+              <span class="service-tag">RIOHS · Ley 21.643</span>
+            </div>
+            <h3>Gestión Documental y Ley Karin</h3>
+            <p class="service-summary">Documentación normativa clara, actualizada y adaptada a tu rubro para respaldar a la organización ante exigencias legales.</p>
+
+            <button type="button" class="service-toggle-btn" aria-expanded="false">
+              <span class="toggle-label">Ver más</span>
+              <span class="toggle-icon" aria-hidden="true">+</span>
+            </button>
+
+            <div class="service-details">
+              <span class="details-title">Alcance del servicio:</span>
+              <ul class="service-list">
+                <li>Elaboración y actualización de Reglamento Interno (RIOHS).</li>
+                <li>Implementación de protocolo Ley N° 21.643 (Ley Karin) y difusión interna.</li>
+                <li>Auditoría documental preventiva para recursos humanos y gerencia.</li>
+                <li>Análisis de tasa de siniestralidad y rebaja de cotización (D.S. N° 67).</li>
+                <li>Estandarización de registros de entrega, charlas y procedimientos.</li>
+              </ul>
+              <a href="/contacto.html" class="service-quote-link">Regularizar documentación →</a>
+            </div>
+          </article>
+
+          <!-- SERVICIO 6: PROTOCOLOS MINSAL Y SUBCONTRATACIÓN -->
+          <article class="service-card">
+            <div class="service-card-top">
+              <div class="service-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                </svg>
+              </div>
+              <span class="service-tag">MINSAL · Ley 20.123</span>
+            </div>
+            <h3>Protocolos MINSAL y Contratistas</h3>
+            <p class="service-summary">Vigilancia de agentes de salud ocupacional y acreditación documental ágil para operar con mandantes bajo Ley 20.123.</p>
+
+            <button type="button" class="service-toggle-btn" aria-expanded="false">
+              <span class="toggle-label">Ver más</span>
+              <span class="toggle-icon" aria-hidden="true">+</span>
+            </button>
+
+            <div class="service-details">
+              <span class="details-title">Alcance del servicio:</span>
+              <ul class="service-list">
+                <li>Gestión de Protocolos MINSAL (PREXOR, TMERT, MMC, Radiación UV, PLANESI).</li>
+                <li>Aplicación y seguimiento de riesgo psicosocial (CEAL-SM / SUSESO).</li>
+                <li>Coordinación de evaluaciones de higiene industrial con mutualidades.</li>
+                <li>Cumplimiento Ley N° 20.123 de Subcontratación y carpetas de arranque.</li>
+                <li>Carga y administración eficiente de plataformas de control de contratistas.</li>
+              </ul>
+              <a href="/contacto.html" class="service-quote-link">Solicitar asesoría técnica →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- MODALIDADES DE ACOMPAÑAMIENTO -->
+    <section class="modes-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Modalidades de atención</span>
+          <h2>Flexibilidad según la etapa de tu empresa o comunidad</h2>
+        </div>
+
+        <div class="modes-grid">
+          <div class="mode-box">
+            <h3>1. Plan Mensual Externo</h3>
+            <p>Ideal para pymes, colegios y empresas en operación continua que necesitan un asesor fijo con visitas programadas sin asumir el costo de un departamento interno.</p>
+          </div>
+          <div class="mode-box">
+            <h3>2. Proyectos y Acreditaciones</h3>
+            <p>Intervenciones acotadas con entregables definidos: Planes de Emergencia Ley 21.442, adecuación D.S. 44, carpetas de arranque, RIOHS o levantamiento de sumarios.</p>
+          </div>
+          <div class="mode-box">
+            <h3>3. Auditoría e Inspección Puntual</h3>
+            <p>Diagnóstico objetivo en terreno para detectar brechas legales y operativas antes de una licitación, inicio de faena o fiscalización de autoridad.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOQUE REDIRECCIÓN A CONTACTO -->
+    <section class="cta-banner">
+      <div class="container cta-banner-inner">
+        <div>
+          <h2>¿Buscas un plan mensual o necesitas resolver un requerimiento normativo puntual?</h2>
+          <p>Conversemos sobre la operación de tu empresa o condominio para enviarte una propuesta técnica a medida.</p>
+        </div>
+        <a href="/contacto.html" class="btn btn-accent">Ir a Contacto →</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER UNIFORME -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="/images/Logo%20Fondo%20Oscuro.jpg"
+               onerror="fixImg(this, 'Logo Fondo Oscuro.jpg')"
+               alt="Prevención Smart"
+               class="footer-logo">
+          <p>Consultoría especializada en prevención de riesgos laborales, planes de emergencia y cumplimiento normativo en Chile.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="/index.html">Inicio</a></li>
+            <li><a href="/nosotros.html">Nosotros</a></li>
+            <li><a href="/servicios.html">Servicios</a></li>
+            <li><a href="/actualidad.html">Actualidad</a></li>
+            <li><a href="/contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Servicios</h4>
+          <ul>
+            <li><a href="/servicios.html">Gestión D.S. N° 44</a></li>
+            <li><a href="/servicios.html">Planes Ley 21.442</a></li>
+            <li><a href="/servicios.html">Protocolos MINSAL</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Atención</h4>
+          <ul>
+            <li><span>prevencionsmart.cl</span></li>
+            <li><a href="https://wa.me/56968788029?text=Hola%20Prevenci%C3%B3n%20Smart%2C%20quisiera%20consultar%20por%20una%20asesor%C3%ADa." target="_blank" rel="noopener noreferrer">WhatsApp +56 9 6878 8029</a></li>
+            <li><a href="/contacto.html">Ver canales de contacto</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="current-year">2026</span> Prevención Smart (prevencionsmart.cl). Todos los derechos reservados.</p>
+        <div>
+          <button type="button" class="footer-legal-btn" id="open-privacy">Aviso de Privacidad</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+  <a href="https://wa.me/56968788029?text=Hola%20Prevenci%C3%B3n%20Smart%2C%20quisiera%20consultar%20por%20una%20asesor%C3%ADa."
+     class="whatsapp-float"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Contactar por WhatsApp al +56 9 6878 8029">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.07c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.97-.31-1.67-.61-2.94-1.27-4.86-4.23-5.01-4.43-.15-.2-1.2-1.59-1.2-3.04 0-1.45.76-2.16 1.03-2.46.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.04.91 2.19.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.76 1.26 1.64 2.04 1.13 1 2.08 1.31 2.38 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.49.22.57.35.07.12.07.72-.17 1.4z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- MODAL AVISO DE PRIVACIDAD -->
+  <div class="modal-backdrop" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="privacy-title">Aviso de Privacidad</h3>
+        <button type="button" class="modal-close" id="close-privacy" aria-label="Cerrar">×</button>
+      </div>
+      <p><strong>prevencionsmart.cl</strong> respeta la privacidad de las personas, comunidades y organizaciones que se comunican a través de este sitio web.</p>
+      <p><strong>Finalidad de los datos:</strong> Los antecedentes de contacto proporcionados por los usuarios se utilizan exclusivamente para responder consultas técnicas, coordinar diagnósticos y elaborar propuestas de servicios en prevención de riesgos.</p>
+      <p><strong>Confidencialidad:</strong> No comercializamos, cedemos ni compartimos información de contacto con terceros ajenos a la prestación directa de la asesoría solicitada.</p>
+      <p><strong>Derechos del titular:</strong> Para solicitar la rectificación o eliminación de sus datos de contacto, puede escribir directamente a <strong>cristian.olmedo.p@gmail.com</strong>.</p>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Año dinámico en footer
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      // Menú móvil
+      const menuToggle = document.getElementById('menu-toggle');
+      const mainNav = document.getElementById('main-nav');
+      if (menuToggle && mainNav) {
+        menuToggle.addEventListener('click', () => {
+          const isOpen = mainNav.classList.toggle('is-open');
+          menuToggle.setAttribute('aria-expanded', isOpen);
+        });
+      }
+
+      // Bloques interactivos de Servicios ("Ver más" / "Cerrar")
+      const serviceCards = document.querySelectorAll('.service-card');
+      serviceCards.forEach((card) => {
+        const toggleBtn = card.querySelector('.service-toggle-btn');
+        const toggleLabel = card.querySelector('.toggle-label');
+        const toggleIcon = card.querySelector('.toggle-icon');
+
+        card.addEventListener('click', (e) => {
+          // Si hace clic en el enlace hacia Contacto, navegar normalmente sin bloquear
+          if (e.target.closest('a')) return;
+
+          const isOpen = card.classList.toggle('is-open');
+          if (toggleBtn) toggleBtn.setAttribute('aria-expanded', String(isOpen));
+          if (toggleLabel) toggleLabel.textContent = isOpen ? 'Cerrar' : 'Ver más';
+          if (toggleIcon) toggleIcon.textContent = isOpen ? '−' : '+';
+        });
+      });
+
+      // Modal Aviso de Privacidad
+      const privacyModal = document.getElementById('privacy-modal');
+      const openPrivacy = document.getElementById('open-privacy');
+      const closePrivacy = document.getElementById('close-privacy');
+      if (openPrivacy && privacyModal && closePrivacy) {
+        openPrivacy.addEventListener('click', () => {
+          privacyModal.classList.add('is-open');
+        });
+        closePrivacy.addEventListener('click', () => privacyModal.classList.remove('is-open'));
+        privacyModal.addEventListener('click', (e) => {
+          if (e.target === privacyModal) privacyModal.classList.remove('is-open');
+        });
+      }
+    });
+  </script>
+</body>
+</html>
