@@ -1,0 +1,1426 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prevención Smart | Consultoría en Prevención de Riesgos en Chile</title>
+    <meta name="description" content="Asesoría especializada en prevención de riesgos laborales, Decreto Supremo N° 44, planes de emergencia Ley 21.442 y cumplimiento normativo para empresas y comunidades en Chile.">
+    <meta name="author" content="Cristian Andrés Olmedo Pimentel - Prevención Smart">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Prevención Smart | Prevención de Riesgos en Chile">
+    <meta property="og:description" content="Gestión preventiva técnica, clara y trazable para empresas, edificios y proyectos en Chile.">
+    <meta property="og:image" content="imágenes/Logo%20Fondo%20Claro.jpg">
+    <meta property="og:url" content="https://prevencionsmart.cl/">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="imágenes/Logo%20Favicon.jpg">
+    <link rel="apple-touch-icon" href="imágenes/Logo%20Favicon.jpg">
+
+    <!-- Tipografía corporativa -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --navy-950: #071324;
+            --navy-900: #0B1D36;
+            --navy-800: #132C4E;
+            --navy-700: #1D4273;
+            --slate-700: #334155;
+            --slate-600: #475569;
+            --slate-200: #E2E8F0;
+            --slate-100: #F1F5F9;
+            --surface-bg: #F8FAFC;
+            --white: #FFFFFF;
+            --safety-yellow: #F4B400;
+            --safety-yellow-hover: #DDA200;
+            --whatsapp-green: #25D366;
+            --whatsapp-hover: #1EBE5D;
+            --radius: 6px;
+            --shadow-sm: 0 2px 8px rgba(11, 29, 54, 0.06);
+            --shadow-md: 0 10px 28px rgba(11, 29, 54, 0.10);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--slate-700);
+            background-color: var(--white);
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: var(--navy-900);
+            line-height: 1.22;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* ==================== TOP BAR ==================== */
+        .top-bar {
+            background-color: var(--navy-950);
+            color: #CBD5E1;
+            font-size: 0.8125rem;
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .top-bar-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .top-bar-info {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .top-bar-links a:hover {
+            color: var(--safety-yellow);
+        }
+
+        /* ==================== HEADER UNIFORME ==================== */
+        .site-header {
+            background-color: var(--white);
+            border-bottom: 1px solid var(--slate-200);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 82px;
+            gap: 24px;
+        }
+
+        .brand-logo img {
+            height: 54px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .main-nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .main-nav a {
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--navy-900);
+            padding: 8px 0;
+            position: relative;
+            transition: color 0.2s ease;
+        }
+
+        .main-nav a:hover,
+        .main-nav a.active {
+            color: var(--navy-700);
+        }
+
+        .main-nav a.active::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: -2px;
+            height: 3px;
+            background-color: var(--safety-yellow);
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        /* ==================== BOTONES ==================== */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 0.95rem;
+            padding: 13px 24px;
+            border-radius: var(--radius);
+            transition: all 0.2s ease;
+            cursor: pointer;
+            border: 1.5px solid transparent;
+        }
+
+        .btn-sm {
+            padding: 9px 18px;
+            font-size: 0.875rem;
+        }
+
+        .btn-primary {
+            background-color: var(--navy-900);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--navy-800);
+        }
+
+        .btn-outline {
+            border-color: var(--navy-900);
+            color: var(--navy-900);
+            background-color: transparent;
+        }
+
+        .btn-outline:hover {
+            background-color: var(--navy-900);
+            color: var(--white);
+        }
+
+        .btn-accent {
+            background-color: var(--safety-yellow);
+            color: var(--navy-950);
+            font-weight: 700;
+        }
+
+        .btn-accent:hover {
+            background-color: var(--safety-yellow-hover);
+        }
+
+        /* ==================== HERO (INICIO) ==================== */
+        .hero-section {
+            background: linear-gradient(180deg, var(--surface-bg) 0%, var(--white) 100%);
+            padding: 72px 0 84px;
+            border-bottom: 1px solid var(--slate-200);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.25fr 0.85fr;
+            gap: 56px;
+            align-items: center;
+        }
+
+        .badge-normativa {
+            display: inline-block;
+            background-color: rgba(11, 29, 54, 0.08);
+            color: var(--navy-900);
+            font-weight: 700;
+            font-size: 0.8rem;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            padding: 6px 12px;
+            border-left: 3px solid var(--safety-yellow);
+            margin-bottom: 18px;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(2rem, 3.6vw, 2.85rem);
+            font-weight: 800;
+            margin-bottom: 20px;
+            letter-spacing: -0.02em;
+        }
+
+        .hero-lead {
+            font-size: 1.1rem;
+            color: var(--slate-600);
+            margin-bottom: 30px;
+            max-width: 600px;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .hero-metrics {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+            padding-top: 24px;
+            border-top: 1px solid var(--slate-200);
+        }
+
+        .metric-item strong {
+            display: block;
+            color: var(--navy-900);
+            font-size: 1rem;
+        }
+
+        .metric-item span {
+            font-size: 0.875rem;
+            color: var(--slate-600);
+        }
+
+        .hero-brand-card {
+            background-color: var(--white);
+            border: 1px solid var(--slate-200);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            padding: 36px 28px;
+            text-align: center;
+        }
+
+        .hero-brand-card img {
+            max-height: 120px;
+            width: auto;
+            margin: 0 auto 20px;
+            object-fit: contain;
+        }
+
+        .hero-brand-card strong {
+            display: block;
+            color: var(--navy-900);
+            font-size: 1.1rem;
+            margin-bottom: 6px;
+        }
+
+        .hero-brand-card span {
+            display: block;
+            font-size: 0.9rem;
+            color: var(--slate-600);
+        }
+
+        /* ==================== SECCIONES ==================== */
+        .page-section {
+            padding: 80px 0;
+            border-bottom: 1px solid var(--slate-200);
+        }
+
+        .page-section.alt-bg {
+            background-color: var(--surface-bg);
+        }
+
+        .section-header {
+            max-width: 760px;
+            margin-bottom: 44px;
+        }
+
+        .section-header-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 44px;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .section-kicker {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--navy-700);
+            margin-bottom: 8px;
+        }
+
+        .section-header h2,
+        .section-header-row h2 {
+            font-size: clamp(1.65rem, 2.6vw, 2.15rem);
+            margin-bottom: 12px;
+        }
+
+        /* ==================== NOSOTROS (CURRÍCULUM) ==================== */
+        .cv-top-grid {
+            display: grid;
+            grid-template-columns: 0.78fr 1.22fr;
+            gap: 36px;
+            align-items: start;
+            margin-bottom: 36px;
+        }
+
+        .cv-photo-card {
+            background-color: var(--surface-bg);
+            border: 1px solid var(--slate-200);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .cv-photo-frame {
+            aspect-ratio: 4 / 5;
+            overflow: hidden;
+            background-color: var(--navy-900);
+        }
+
+        .cv-photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+        }
+
+        .cv-photo-footer {
+            padding: 18px 20px;
+            background-color: var(--navy-900);
+            color: var(--white);
+        }
+
+        .cv-photo-footer strong {
+            display: block;
+            font-size: 1.02rem;
+            color: var(--white);
+        }
+
+        .cv-photo-footer span {
+            display: block;
+            font-size: 0.85rem;
+            color: #CBD5E1;
+            margin-top: 2px;
+        }
+
+        .cv-photo-meta {
+            padding: 18px 20px;
+            font-size: 0.9rem;
+        }
+
+        .cv-photo-meta p + p {
+            margin-top: 8px;
+        }
+
+        .cv-linkedin-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 12px;
+            font-weight: 700;
+            color: var(--navy-900);
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .cv-linkedin-link:hover {
+            color: var(--navy-700);
+        }
+
+        .about-box {
+            background-color: var(--white);
+            border: 1px solid var(--slate-200);
+            border-left: 4px solid var(--navy-900);
+            border-radius: var(--radius);
+            padding: 28px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .about-box h3 {
+            font-size: 1.2rem;
+            margin-bottom: 14px;
+        }
+
+        .about-box p + p {
+            margin-top: 12px;
+        }
+
+        .cv-bottom-grid {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 32px;
+            align-items: start;
+        }
+
+        .cv-side-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .timeline-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .timeline-item {
+            padding-bottom: 14px;
+            border-bottom: 1px solid var(--slate-100);
+        }
+
+        .timeline-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .timeline-role {
+            display: block;
+            font-weight: 700;
+            color: var(--navy-900);
+            font-size: 0.96rem;
+        }
+
+        .timeline-org {
+            display: block;
+            font-weight: 600;
+            color: var(--navy-700);
+            font-size: 0.89rem;
+        }
+
+        .timeline-meta {
+            display: block;
+            font-size: 0.82rem;
+            color: var(--slate-600);
+            margin-top: 2px;
+        }
+
+        .normas-list {
+            list-style: none;
+        }
+
+        .normas-list li {
+            padding: 9px 0;
+            border-bottom: 1px solid var(--slate-100);
+            font-size: 0.91rem;
+        }
+
+        .normas-list li:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .quote-box {
+            background-color: var(--surface-bg);
+            border-left: 3px solid var(--safety-yellow);
+            padding: 16px 18px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            color: var(--slate-700);
+        }
+
+        .quote-box footer {
+            margin-top: 8px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--navy-900);
+        }
+
+        .cv-contact-redirect {
+            margin-top: 36px;
+            background-color: var(--surface-bg);
+            border: 1px solid var(--slate-200);
+            border-radius: var(--radius);
+            padding: 24px 28px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .cv-contact-redirect h3 {
+            font-size: 1.15rem;
+            margin-bottom: 4px;
+        }
+
+        .cv-contact-redirect p {
+            font-size: 0.93rem;
+            color: var(--slate-600);
+        }
+
+        /* Servicios y Actualidad */
+        .services-grid,
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .service-box,
+        .news-card {
+            background-color: var(--white);
+            border: 1px solid var(--slate-200);
+            border-radius: var(--radius);
+            padding: 30px 26px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .service-box h3,
+        .news-card h3 {
+            font-size: 1.18rem;
+            margin-bottom: 10px;
+        }
+
+        .service-box {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-box > p {
+            font-size: 0.94rem;
+            color: var(--slate-600);
+            margin-bottom: 18px;
+        }
+
+        .service-list {
+            list-style: none;
+            margin-bottom: 22px;
+            flex-grow: 1;
+        }
+
+        .service-list li {
+            font-size: 0.9rem;
+            padding-left: 18px;
+            position: relative;
+            margin-bottom: 8px;
+        }
+
+        .service-list li::before {
+            content: "";
+            width: 6px;
+            height: 6px;
+            background-color: var(--safety-yellow);
+            position: absolute;
+            left: 0;
+            top: 9px;
+        }
+
+        .service-more {
+            font-weight: 700;
+            font-size: 0.9rem;
+            color: var(--navy-900);
+            border-top: 1px solid var(--slate-200);
+            padding-top: 14px;
+        }
+
+        /* Actualidad */
+        .news-card {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: box-shadow 0.2s ease, transform 0.2s ease;
+        }
+
+        .news-card:hover {
+            box-shadow: var(--shadow-md);
+            transform: translateY(-2px);
+        }
+
+        .news-meta {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--navy-700);
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            gap: 8px;
+        }
+
+        .news-card p {
+            font-size: 0.92rem;
+            color: var(--slate-600);
+            margin-bottom: 18px;
+        }
+
+        .news-read-link {
+            font-weight: 700;
+            font-size: 0.88rem;
+            color: var(--navy-900);
+        }
+
+        .helper-note {
+            margin-top: 24px;
+            padding: 14px 18px;
+            background-color: var(--surface-bg);
+            border: 1px dashed var(--slate-200);
+            border-radius: var(--radius);
+            font-size: 0.86rem;
+            color: var(--slate-600);
+        }
+
+        /* ==================== CTA BANNER ==================== */
+        .cta-banner {
+            background-color: var(--navy-900);
+            color: var(--white);
+            padding: 60px 0;
+        }
+
+        .cta-banner-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 32px;
+            flex-wrap: wrap;
+        }
+
+        .cta-banner h2 {
+            color: var(--white);
+            font-size: clamp(1.5rem, 2.4vw, 2rem);
+            margin-bottom: 8px;
+            max-width: 680px;
+        }
+
+        .cta-banner p {
+            color: #CBD5E1;
+        }
+
+        /* ==================== FOOTER UNIFORME ==================== */
+        .site-footer {
+            background-color: var(--navy-950);
+            color: #CBD5E1;
+            padding: 64px 0 30px;
+            font-size: 0.92rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.4fr 0.8fr 1fr 1fr;
+            gap: 40px;
+            padding-bottom: 44px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-logo {
+            height: 54px;
+            width: auto;
+            margin-bottom: 16px;
+        }
+
+        .footer-col h4 {
+            color: var(--white);
+            font-size: 0.95rem;
+            margin-bottom: 16px;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col li {
+            margin-bottom: 10px;
+        }
+
+        .footer-col a:hover {
+            color: var(--safety-yellow);
+        }
+
+        .footer-bottom {
+            padding-top: 22px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+            font-size: 0.85rem;
+            color: #94A3B8;
+        }
+
+        .footer-legal a {
+            color: #E2E8F0;
+            font-weight: 600;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            cursor: pointer;
+        }
+
+        .footer-legal a:hover {
+            color: var(--safety-yellow);
+        }
+
+        /* ==================== BOTÓN FLOTANTE WHATSAPP ==================== */
+        .whatsapp-float {
+            position: fixed;
+            right: 22px;
+            bottom: 22px;
+            z-index: 150;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background-color: var(--whatsapp-green);
+            color: #FFFFFF;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            font-size: 0.9rem;
+            padding: 12px 18px;
+            border-radius: 50px;
+            box-shadow: 0 8px 22px rgba(7, 19, 36, 0.25);
+            transition: transform 0.2s ease, background-color 0.2s ease;
+        }
+
+        .whatsapp-float:hover {
+            background-color: var(--whatsapp-hover);
+            transform: translateY(-2px);
+        }
+
+        .whatsapp-float svg {
+            width: 22px;
+            height: 22px;
+            fill: currentColor;
+            flex-shrink: 0;
+        }
+
+        /* ==================== MODAL AVISO DE PRIVACIDAD ==================== */
+        .modal-backdrop {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(7, 19, 36, 0.72);
+            z-index: 200;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .modal-backdrop.is-open {
+            display: flex;
+        }
+
+        .modal-box {
+            background: var(--white);
+            color: var(--slate-700);
+            max-width: 680px;
+            width: 100%;
+            max-height: 85vh;
+            overflow-y: auto;
+            border-radius: var(--radius);
+            padding: 32px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 18px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--slate-200);
+        }
+
+        .modal-close {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--navy-900);
+            line-height: 1;
+        }
+
+        .modal-box p {
+            margin-bottom: 12px;
+            font-size: 0.94rem;
+        }
+
+        /* ==================== RESPONSIVE ==================== */
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            flex-direction: column;
+            gap: 5px;
+            padding: 6px;
+        }
+
+        .menu-toggle span {
+            width: 24px;
+            height: 2.5px;
+            background-color: var(--navy-900);
+            display: block;
+        }
+
+        @media (max-width: 960px) {
+            .hero-grid,
+            .cv-top-grid,
+            .cv-bottom-grid,
+            .services-grid,
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cv-photo-card {
+                max-width: 400px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .top-bar {
+                display: none;
+            }
+
+            .menu-toggle {
+                display: flex;
+            }
+
+            .main-nav {
+                display: none;
+                position: absolute;
+                top: 82px;
+                left: 0;
+                right: 0;
+                background-color: var(--white);
+                border-bottom: 1px solid var(--slate-200);
+                padding: 20px 24px;
+            }
+
+            .main-nav.is-open {
+                display: block;
+            }
+
+            .main-nav ul {
+                flex-direction: column;
+                gap: 14px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .whatsapp-float span {
+                display: none;
+            }
+
+            .whatsapp-float {
+                padding: 14px;
+                border-radius: 50%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ==================== BARRA SUPERIOR ==================== -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-bar-info">
+                <span>Prevención de Riesgos en Chile · D.S. 44 · Ley 21.442 · MINSAL</span>
+            </div>
+            <div class="top-bar-links">
+                <a href="#contacto" class="nav-link" data-section="contacto">Canales de contacto</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== HEADER UNIFORME ==================== -->
+    <header class="site-header" id="site-header">
+        <div class="container header-inner">
+            <a href="#inicio" class="brand-logo nav-link" data-section="inicio" aria-label="Inicio Prevención Smart">
+                <img src="imágenes/Logo%20Fondo%20Claro.jpg" alt="Prevención Smart - prevencionsmart.cl">
+            </a>
+
+            <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+                <ul>
+                    <li><a href="#inicio" class="nav-link" data-section="inicio">Inicio</a></li>
+                    <li><a href="#nosotros" class="nav-link active" data-section="nosotros">Nosotros</a></li>
+                    <li><a href="#servicios" class="nav-link" data-section="servicios">Servicios</a></li>
+                    <li><a href="#actualidad" class="nav-link" data-section="actualidad">Actualidad</a></li>
+                    <li><a href="#contacto" class="nav-link" data-section="contacto">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#contacto" class="btn btn-primary btn-sm nav-link" data-section="contacto">Contacto</a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==================== 1. INICIO ==================== -->
+        <section id="inicio" class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="badge-normativa">Consultoría Técnica · Chile</span>
+                    <h1>Prevención de riesgos clara, rigurosa y alineada con la normativa chilena.</h1>
+                    <p class="hero-lead">
+                        Acompañamos a empresas, administraciones de edificios y proyectos operativos a cumplir con el <strong>Decreto Supremo N° 44</strong>, la <strong>Ley 21.442</strong> y los protocolos MINSAL con respaldo técnico real.
+                    </p>
+                    <div class="hero-cta-group">
+                        <a href="#servicios" class="btn btn-primary nav-link" data-section="servicios">Conocer servicios</a>
+                        <a href="#contacto" class="btn btn-outline nav-link" data-section="contacto">Ir a Contacto</a>
+                    </div>
+
+                    <div class="hero-metrics">
+                        <div class="metric-item">
+                            <strong>Enfoque Normativo</strong>
+                            <span>Respaldo ante fiscalizaciones</span>
+                        </div>
+                        <div class="metric-item">
+                            <strong>Gestión Práctica</strong>
+                            <span>Documentación y control en terreno</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-brand-card">
+                    <img src="imágenes/Logo%20Fondo%20Claro.jpg" alt="Prevención Smart">
+                    <strong>Prevención Smart</strong>
+                    <span>prevencionsmart.cl · Seguridad y Salud Ocupacional</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 2. NOSOTROS (CURRÍCULUM) ==================== -->
+        <section id="nosotros" class="page-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">Nosotros · Currículum</span>
+                    <h2>Cristian Andrés Olmedo Pimentel</h2>
+                    <p>Asesor e Ingeniero en Prevención de Riesgos con trayectoria en seguridad y salud ocupacional, cumplimiento normativo, planes de emergencia y gestión de subcontratación en Chile.</p>
+                </div>
+
+                <div class="cv-top-grid">
+                    <div class="cv-photo-card">
+                        <div class="cv-photo-frame">
+                            <img src="imágenes/Cristian1.jpeg" alt="Cristian Andrés Olmedo Pimentel">
+                        </div>
+                        <div class="cv-photo-footer">
+                            <strong>Cristian Andrés Olmedo Pimentel</strong>
+                            <span>Asesor en Prevención de Riesgos</span>
+                        </div>
+                        <div class="cv-photo-meta">
+                            <p><strong>Ubicación:</strong> Área Metropolitana de Santiago y Región de Valparaíso, Chile.</p>
+                            <p><strong>Acreditación:</strong> Experto en Prevención de Riesgos, Categoría Profesional (SEREMI de Salud RM).</p>
+                            <a href="https://cl.linkedin.com/in/cristian-andr%C3%A9s-olmedo-pimentel-3a2886145" class="cv-linkedin-link" target="_blank" rel="noopener noreferrer">
+                                Perfil de LinkedIn →
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="about-box">
+                        <h3>Perfil profesional</h3>
+                        <p>Apoyo a las organizaciones en el cumplimiento normativo y la optimización de su gestión de prevención de riesgos. Mi experiencia abarca la implementación de Planes de Emergencia para condominios (Ley de Copropiedad Inmobiliaria), la aplicación del nuevo Decreto 44 (vigente desde febrero de 2025), la gestión de Protocolos MINSAL, la elaboración de planes para la reducción del riesgo de desastres y la implementación de Sistemas de Gestión de Seguridad y Salud Ocupacional (ISO 45001).</p>
+                        <p>Además, facilito la gestión de la Ley 20.123 y el manejo eficiente de plataformas de subcontratación, entregando un acompañamiento cercano, resolutivo y adaptable a los desafíos operativos de cada organización.</p>
+                    </div>
+                </div>
+
+                <div class="cv-bottom-grid">
+                    <div class="about-box">
+                        <h3>Experiencia laboral</h3>
+                        <ul class="timeline-list">
+                            <li class="timeline-item">
+                                <span class="timeline-role">Experto en Prevención de Riesgos</span>
+                                <span class="timeline-org">Instituto de Seguridad del Trabajo - IST</span>
+                                <span class="timeline-meta">jun 2024 – actualidad (2 años 7 meses) · Viña del Mar, Región de Valparaíso, Chile</span>
+                            </li>
+                            <li class="timeline-item">
+                                <span class="timeline-role">Asesor en Prevención de Riesgos</span>
+                                <span class="timeline-org">Netland Chile S.A.</span>
+                                <span class="timeline-meta">may 2019 – jun 2024 (5 años 2 meses)</span>
+                            </li>
+                            <li class="timeline-item">
+                                <span class="timeline-role">Ingeniero en Prevención de Riesgos</span>
+                                <span class="timeline-org">Klap</span>
+                                <span class="timeline-meta">abr 2018 – may 2023 (5 años 2 meses)</span>
+                            </li>
+                            <li class="timeline-item">
+                                <span class="timeline-role">Consultor de Prevención de Riesgos</span>
+                                <span class="timeline-org">Consultora Laboral Safety SPA.</span>
+                                <span class="timeline-meta">dic 2017 – abr 2019 (1 año 5 meses) · Región Metropolitana</span>
+                            </li>
+                            <li class="timeline-item">
+                                <span class="timeline-role">Práctica profesional Ingeniero en Prevención de Riesgos</span>
+                                <span class="timeline-org">Corporación Municipal de Quilpué</span>
+                                <span class="timeline-meta">ago 2016 – dic 2016 (5 meses) · Quilpué, Región de Valparaíso, Chile</span>
+                            </li>
+                            <li class="timeline-item">
+                                <span class="timeline-role">Asesor en Prevención de Riesgos</span>
+                                <span class="timeline-org">Ecoport Spa</span>
+                                <span class="timeline-meta">ene 2014 – dic 2015 (2 años) · Viña del Mar, Región de Valparaíso, Chile</span>
+                            </li>
+                            <li class="timeline-item">
+                                <span class="timeline-role">Práctica Profesional Técnico Prevención de Riesgos</span>
+                                <span class="timeline-org">Constructora Protecmin</span>
+                                <span class="timeline-meta">mar 2014 – jul 2014 (5 meses) · Viña del Mar, Región de Valparaíso, Chile</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="cv-side-stack">
+                        <div class="about-box">
+                            <h3>Educación</h3>
+                            <ul class="normas-list">
+                                <li><strong>Ingeniería — Ingeniero Prevención de Riesgos:</strong> Universidad Santo Tomás (CL) · 2012 – 2017.</li>
+                                <li><strong>Técnico en Prevención de Riesgos:</strong> Centro de Formación Técnica Santo Tomás · 2012 – 2014.</li>
+                            </ul>
+                        </div>
+
+                        <div class="about-box">
+                            <h3>Licencias y certificaciones</h3>
+                            <ul class="normas-list">
+                                <li><strong>Excel Nivel Básico:</strong> eClass · Expedición: jul 2025 · ID: 5022d3ffc048cd8998441350766012d7.</li>
+                                <li><strong>Experto en Prevención de Riesgos, Categoría Profesional:</strong> SEREMI de Salud Región Metropolitana · Expedición: jul 2017.</li>
+                                <li><strong>Conductor clase B, C y D:</strong> Municipalidad de Ñuñoa.</li>
+                                <li><strong>Experto en Prevención de Riesgos, categoría Técnico:</strong> SEREMI de Salud Región Metropolitana.</li>
+                            </ul>
+                        </div>
+
+                        <div class="about-box">
+                            <h3>Recomendaciones</h3>
+                            <blockquote class="quote-box">
+                                <p>«Excelente Profesional. Muy comprometido con su trabajo. Proactivo y dinámico, cualidades muy preciadas en su campo de trabajo. Se adapta de forma rápida y eficaz a los imprevistos. 100% recomendado.»</p>
+                                <footer>— Emilio Esteban Muñoz</footer>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cv-contact-redirect">
+                    <div>
+                        <h3>¿Deseas coordinar una asesoría o consulta profesional?</h3>
+                        <p>Revisa los canales disponibles en la sección Contacto.</p>
+                    </div>
+                    <a href="#contacto" class="btn btn-primary nav-link" data-section="contacto">Ir a Contacto →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 3. SERVICIOS ==================== -->
+        <section id="servicios" class="page-section alt-bg">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">Servicios</span>
+                    <h2>Soluciones preventivas adaptadas a cada etapa</h2>
+                    <p>Servicios estructurados para dar cumplimiento legal, prevenir accidentes y responder con orden ante auditorías o fiscalizaciones.</p>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-box">
+                        <h3>Gestión Preventiva Continua</h3>
+                        <p>Asesoría periódica para empresas que requieren un sistema preventivo activo y al día.</p>
+                        <ul class="service-list">
+                            <li>Matriz IPER y evaluación de riesgos operativos</li>
+                            <li>Adecuación al Decreto Supremo N° 44</li>
+                            <li>Capacitaciones, ODI e investigación de incidentes</li>
+                        </ul>
+                        <a href="#contacto" class="service-more nav-link" data-section="contacto">Ir a Contacto →</a>
+                    </article>
+
+                    <article class="service-box">
+                        <h3>Planes de Emergencia y Evacuación</h3>
+                        <p>Elaboración y actualización de planes para edificios, comunidades, empresas y colegios.</p>
+                        <ul class="service-list">
+                            <li>Cumplimiento Ley 21.442 y protocolos PISE</li>
+                            <li>Planos de evacuación y ubicación de recursos de emergencia</li>
+                            <li>Capacitación a brigadas y coordinación de simulacros</li>
+                        </ul>
+                        <a href="#contacto" class="service-more nav-link" data-section="contacto">Ir a Contacto →</a>
+                    </article>
+
+                    <article class="service-box">
+                        <h3>Protocolos y Control de Contratistas</h3>
+                        <p>Preparación documental y verificación en terreno para operar sin observaciones.</p>
+                        <ul class="service-list">
+                            <li>Implementación de protocolos MINSAL</li>
+                            <li>Carpetas de acreditación para empresas contratistas</li>
+                            <li>Inspecciones y levantamiento de brechas</li>
+                        </ul>
+                        <a href="#contacto" class="service-more nav-link" data-section="contacto">Ir a Contacto →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 4. ACTUALIDAD (AUTO-ACTUALIZABLE) ==================== -->
+        <section id="actualidad" class="page-section">
+            <div class="container">
+                <div class="section-header-row">
+                    <div>
+                        <span class="section-kicker">Actualidad</span>
+                        <h2>Publicaciones y novedades normativas</h2>
+                    </div>
+                </div>
+
+                <div class="news-grid" id="actualidad-feed">
+                    <p>Cargando publicaciones...</p>
+                </div>
+
+                <div class="helper-note">
+                    <strong>Actualización automática:</strong> Cada archivo <code>.html</code> que subas dentro de la carpeta <code>actualidad/</code> de tu repositorio en GitHub se incorporará automáticamente aquí (usando su <code>&lt;title&gt;</code>, <code>&lt;meta name="description"&gt;</code> y <code>&lt;meta name="date"&gt;</code>), sin editar este archivo.
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== 5. CONTACTO ==================== -->
+        <section id="contacto" class="page-section alt-bg">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-kicker">Contacto</span>
+                    <h2>Canales de contacto</h2>
+                    <p>Comunícate directamente para consultas, evaluaciones o coordinaciones.</p>
+                </div>
+
+                <div class="about-box" style="max-width: 680px;">
+                    <h3>Atención directa</h3>
+                    <p style="margin-top: 12px;"><strong>Correo electrónico:</strong> <a href="mailto:cristian.olmedo.p@gmail.com" style="text-decoration: underline;">cristian.olmedo.p@gmail.com</a></p>
+                    <p><strong>WhatsApp:</strong> <a href="https://wa.me/56968788029?text=Hola%20Prevenci%C3%B3n%20Smart%2C%20quisiera%20consultar%20por%20una%20asesor%C3%ADa." target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">+56 9 6878 8029</a></p>
+                    <p><strong>LinkedIn:</strong> <a href="https://cl.linkedin.com/in/cristian-andr%C3%A9s-olmedo-pimentel-3a2886145" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">Cristian Andrés Olmedo Pimentel</a></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== CTA BANNER ==================== -->
+        <section class="cta-banner">
+            <div class="container cta-banner-inner">
+                <div>
+                    <h2>Orden preventivo y respaldo normativo para tu operación</h2>
+                    <p>Accede a los canales de contacto de prevencionsmart.cl</p>
+                </div>
+                <a href="#contacto" class="btn btn-accent nav-link" data-section="contacto">Ir a Contacto</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER UNIFORME ==================== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <img src="imágenes/Logo%20Fondo%20Oscuro.jpg" alt="Prevención Smart" class="footer-logo">
+                    <p>Consultoría en prevención de riesgos laborales, planes de emergencia y cumplimiento normativo en Chile.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="#inicio" class="nav-link" data-section="inicio">Inicio</a></li>
+                        <li><a href="#nosotros" class="nav-link" data-section="nosotros">Nosotros</a></li>
+                        <li><a href="#servicios" class="nav-link" data-section="servicios">Servicios</a></li>
+                        <li><a href="#actualidad" class="nav-link" data-section="actualidad">Actualidad</a></li>
+                        <li><a href="#contacto" class="nav-link" data-section="contacto">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#servicios" class="nav-link" data-section="servicios">Gestión D.S. N° 44</a></li>
+                        <li><a href="#servicios" class="nav-link" data-section="servicios">Planes Ley 21.442</a></li>
+                        <li><a href="#servicios" class="nav-link" data-section="servicios">Protocolos MINSAL</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Sitio</h4>
+                    <ul>
+                        <li><span>prevencionsmart.cl</span></li>
+                        <li><a href="https://wa.me/56968788029?text=Hola%20Prevenci%C3%B3n%20Smart%2C%20quisiera%20consultar%20por%20una%20asesor%C3%ADa." target="_blank" rel="noopener noreferrer">WhatsApp: +56 9 6878 8029</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© <span id="current-year">2026</span> Prevención Smart (prevencionsmart.cl). Todos los derechos reservados.</p>
+                <div class="footer-legal">
+                    <a href="#aviso-privacidad" id="open-privacy">Aviso de Privacidad</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== BOTÓN FLOTANTE DE WHATSAPP ==================== -->
+    <a href="https://wa.me/56968788029?text=Hola%20Prevenci%C3%B3n%20Smart%2C%20quisiera%20consultar%20por%20una%20asesor%C3%ADa."
+       class="whatsapp-float"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Contactar por WhatsApp al +56 9 6878 8029">
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M16 3C8.82 3 3 8.82 3 16c0 2.3.6 4.54 1.74 6.52L3 29l6.67-1.72A12.92 12.92 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm7.56 18.42c-.32.9-1.88 1.72-2.6 1.82-.67.1-1.52.14-2.46-.16-.57-.18-1.3-.42-2.24-.82-3.94-1.7-6.51-5.68-6.71-5.94-.2-.26-1.6-2.13-1.6-4.06 0-1.93 1.01-2.88 1.37-3.27.36-.39.79-.49 1.05-.49.26 0 .52 0 .75.01.24.01.56-.09.88.67.32.78 1.1 2.68 1.2 2.88.1.2.16.43.03.69-.13.26-.2.43-.39.66-.2.23-.41.52-.59.7-.2.2-.4.41-.17.8.23.39 1.02 1.68 2.19 2.72 1.5 1.34 2.77 1.76 3.16 1.96.39.2.62.16.85-.1.23-.26.98-1.14 1.24-1.53.26-.39.52-.32.88-.19.36.13 2.28 1.08 2.67 1.27.39.2.65.29.75.46.1.16.1.95-.22 1.85z"/>
+        </svg>
+        <span>WhatsApp</span>
+    </a>
+
+    <!-- ==================== MODAL AVISO DE PRIVACIDAD ==================== -->
+    <div class="modal-backdrop" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3 id="privacy-title">Aviso de Privacidad</h3>
+                <button type="button" class="modal-close" id="close-privacy" aria-label="Cerrar">×</button>
+            </div>
+            <p><strong>prevencionsmart.cl</strong> respeta la privacidad de las personas y organizaciones que consultan a través de este sitio web.</p>
+            <p><strong>Finalidad de los datos:</strong> Los datos ingresados en los formularios o enviados por correo electrónico (nombre, correo, teléfono y detalle de consulta) se utilizan exclusivamente para responder requerimientos de asesoría en prevención de riesgos y gestión normativa.</p>
+            <p><strong>Confidencialidad:</strong> No comercializamos ni cedemos información de contacto a terceros ajenos a la gestión solicitada, salvo obligación legal.</p>
+            <p><strong>Contacto y derechos:</strong> Para solicitar actualización o eliminación de tus datos, escríbenos a <a href="mailto:cristian.olmedo.p@gmail.com" style="text-decoration: underline;">cristian.olmedo.p@gmail.com</a>.</p>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Año actual en footer
+            const yearEl = document.getElementById('current-year');
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+            // Menú móvil
+            const menuToggle = document.getElementById('menu-toggle');
+            const mainNav = document.getElementById('main-nav');
+            if (menuToggle && mainNav) {
+                menuToggle.addEventListener('click', () => {
+                    const isOpen = mainNav.classList.toggle('is-open');
+                    menuToggle.setAttribute('aria-expanded', isOpen);
+                });
+            }
+
+            // Resaltado activo en navegación uniforme
+            const navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    const targetSection = link.getAttribute('data-section');
+                    if (targetSection) {
+                        document.querySelectorAll('.main-nav .nav-link').forEach(el => {
+                            el.classList.toggle('active', el.getAttribute('data-section') === targetSection);
+                        });
+                    }
+                    if (mainNav) mainNav.classList.remove('is-open');
+                });
+            });
+
+            // Modal Aviso de Privacidad
+            const privacyModal = document.getElementById('privacy-modal');
+            const openPrivacy = document.getElementById('open-privacy');
+            const closePrivacy = document.getElementById('close-privacy');
+
+            if (openPrivacy && privacyModal && closePrivacy) {
+                openPrivacy.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    privacyModal.classList.add('is-open');
+                });
+                closePrivacy.addEventListener('click', () => privacyModal.classList.remove('is-open'));
+                privacyModal.addEventListener('click', (e) => {
+                    if (e.target === privacyModal) privacyModal.classList.remove('is-open');
+                });
+            }
+
+            // Carga automática de publicaciones desde /actualidad/ en GitHub
+            cargarActualidadAutomatica();
+        });
+
+        async function cargarActualidadAutomatica() {
+            const container = document.getElementById('actualidad-feed');
+            if (!container) return;
+
+            const owner = 'cristianolmedop-prevencion';
+            const repo = 'prevencionderiesgos';
+            const folder = 'actualidad';
+            const apiUrl = `https://api.github.com/repos/${owner}/${repo}/contents/${folder}`;
+
+            try {
+                const res = await fetch(apiUrl);
+                if (!res.ok) throw new Error('Sin carpeta actualidad aún');
+
+                const files = await res.json();
+                const htmlFiles = files
+                    .filter(f => f.type === 'file' && f.name.endsWith('.html'))
+                    .sort((a, b) => b.name.localeCompare(a.name));
+
+                if (!htmlFiles.length) {
+                    container.innerHTML = getDefaultNewsHtml();
+                    return;
+                }
+
+                const articles = await Promise.all(
+                    htmlFiles.map(async (file) => {
+                        const pageRes = await fetch(`${folder}/${file.name}`);
+                        const htmlText = await pageRes.text();
+                        const doc = new DOMParser().parseFromString(htmlText, 'text/html');
+
+                        return {
+                            url: `${folder}/${file.name}`,
+                            title: doc.querySelector('title')?.textContent?.split('|')[0]?.trim() || file.name.replace('.html', ''),
+                            summary: doc.querySelector('meta[name="description"]')?.getAttribute('content') || 'Publicación técnica disponible en el sitio.',
+                            date: doc.querySelector('meta[name="date"]')?.getAttribute('content') || 'Actualización',
+                            category: doc.querySelector('meta[name="category"]')?.getAttribute('content') || 'Prevención'
+                        };
+                    })
+                );
+
+                container.innerHTML = articles.map(art => `
+                    <article class="news-card">
+                        <div>
+                            <div class="news-meta">
+                                <span>${art.category}</span>
+                                <span>${art.date}</span>
+                            </div>
+                            <h3><a href="${art.url}">${art.title}</a></h3>
+                            <p>${art.summary}</p>
+                        </div>
+                        <a href="${art.url}" class="news-read-link">Leer publicación →</a>
+                    </article>
+                `).join('');
+            } catch (err) {
+                container.innerHTML = getDefaultNewsHtml();
+            }
+        }
+
+        function getDefaultNewsHtml() {
+            return `
+                <article class="news-card">
+                    <div>
+                        <div class="news-meta">
+                            <span>Normativa Chile</span>
+                            <span>Guía base</span>
+                        </div>
+                        <h3>Decreto Supremo N° 44 y gestión preventiva</h3>
+                        <p>Puntos clave para alinear la matriz de riesgos, participación de los trabajadores y documentación preventiva de tu empresa.</p>
+                    </div>
+                    <a href="#contacto" class="news-read-link">Consultar sobre este tema →</a>
+                </article>
+                <article class="news-card">
+                    <div>
+                        <div class="news-meta">
+                            <span>Edificios y Comunidades</span>
+                            <span>Guía base</span>
+                        </div>
+                        <h3>Planes de emergencia bajo Ley 21.442</h3>
+                        <p>Requisitos de elaboración, actualización, planos de evacuación y respaldo documental para comunidades y recintos.</p>
+                    </div>
+                    <a href="#contacto" class="news-read-link">Consultar sobre este tema →</a>
+                </article>
+                <article class="news-card">
+                    <div>
+                        <div class="news-meta">
+                            <span>Publicaciones HTML</span>
+                            <span>Automático</span>
+                        </div>
+                        <h3>Nuevos artículos desde la carpeta /actualidad/</h3>
+                        <p>Sube tus futuros archivos .html a la carpeta <code>actualidad/</code> del repositorio y aparecerán listados aquí automáticamente.</p>
+                    </div>
+                    <a href="#contacto" class="news-read-link">Solicitar apoyo →</a>
+                </article>
+            `;
+        }
+    </script>
+</body>
+</html>
