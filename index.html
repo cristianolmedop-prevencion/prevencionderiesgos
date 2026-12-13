@@ -3,20 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Prevención Smart | Consultoría en Prevención de Riesgos en Chile</title>
-  <meta name="description" content="Asesoría especializada en prevención de riesgos laborales, Decreto Supremo N° 44, Planes de Emergencia Ley 21.442, Protocolos MINSAL y Ley 20.123 en Chile.">
+  <title>Inicio | Prevención Smart · Consultoría en Prevención de Riesgos en Chile</title>
+  <meta name="description" content="Prevención Smart: consultoría técnica en prevención de riesgos laborales, cumplimiento normativo y seguridad ocupacional para empresas y comunidades en Chile.">
   <meta name="author" content="Cristian Andrés Olmedo Pimentel - Prevención Smart">
 
   <!-- Open Graph -->
   <meta property="og:title" content="Prevención Smart | Prevención de Riesgos en Chile">
   <meta property="og:description" content="Gestión preventiva técnica, clara y trazable para empresas, edificios y proyectos en Chile.">
-  <meta property="og:image" content="/images/Logo%20Fondo%20Claro.jpg">
-  <meta property="og:url" content="https://prevencionsmart.cl/">
+  <meta property="og:image" content="https://www.prevencionsmart.cl/images/Logo%20Fondo%20Claro.jpg">
+  <meta property="og:url" content="https://www.prevencionsmart.cl/">
   <meta property="og:type" content="website">
 
   <!-- Favicon -->
-  <link rel="icon" href="/images/Logo%20Favicon.jpg">
-  <link rel="shortcut icon" href="images/Logo%20Favicon.jpg">
+  <link rel="icon" type="image/jpeg" href="/images/Logo%20Favicon.jpg">
   <link rel="apple-touch-icon" href="/images/Logo%20Favicon.jpg">
 
   <!-- Tipografía corporativa -->
@@ -24,13 +23,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Respaldo automático de rutas de imagen para Cloudflare / GitHub / Local -->
   <script>
     function fixImg(img, filename) {
       var enc = encodeURIComponent(filename);
       var fallbacks = [
-        '/images/' + enc,
-        'images/' + filename,
+        'images/' + enc,
         '/images/' + filename,
         'https://raw.githubusercontent.com/cristianolmedop-prevencion/prevencionderiesgos/main/images/' + enc
       ];
@@ -69,10 +66,6 @@
       padding: 0;
     }
 
-    html {
-      scroll-behavior: smooth;
-    }
-
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       color: var(--slate-700);
@@ -104,7 +97,7 @@
       padding: 0 24px;
     }
 
-    /* ==================== TOP BAR ==================== */
+    /* TOP BAR */
     .top-bar {
       background-color: var(--navy-950);
       color: #CBD5E1;
@@ -130,7 +123,7 @@
       color: var(--safety-yellow);
     }
 
-    /* ==================== HEADER UNIFORME ==================== */
+    /* HEADER UNIFORME */
     .site-header {
       background-color: var(--white);
       border-bottom: 1px solid var(--slate-200);
@@ -189,7 +182,7 @@
       gap: 14px;
     }
 
-    /* ==================== BOTONES ==================== */
+    /* BOTONES */
     .btn {
       display: inline-flex;
       align-items: center;
@@ -238,7 +231,7 @@
       background-color: var(--safety-yellow-hover);
     }
 
-    /* ==================== HERO ==================== */
+    /* HERO / CARTA DE PRESENTACIÓN */
     .hero-section {
       background: linear-gradient(180deg, var(--surface-bg) 0%, var(--white) 100%);
       padding: 68px 0 80px;
@@ -357,28 +350,15 @@
       white-space: nowrap;
     }
 
-    /* ==================== SECCIONES ==================== */
+    /* PILARES DE PORTADA */
     .page-section {
       padding: 80px 0;
       border-bottom: 1px solid var(--slate-200);
     }
 
-    .page-section.alt-bg {
-      background-color: var(--surface-bg);
-    }
-
     .section-header {
       max-width: 700px;
       margin-bottom: 48px;
-    }
-
-    .section-header-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      margin-bottom: 44px;
-      gap: 20px;
-      flex-wrap: wrap;
     }
 
     .section-kicker {
@@ -391,33 +371,18 @@
       margin-bottom: 8px;
     }
 
-    .section-header h2,
-    .section-header-row h2 {
+    .section-header h2 {
       font-size: clamp(1.65rem, 2.6vw, 2.15rem);
       margin-bottom: 10px;
     }
 
-    .link-arrow {
-      font-weight: 700;
-      color: var(--navy-900);
-      font-size: 0.95rem;
-    }
-
-    .link-arrow:hover {
-      color: var(--navy-700);
-    }
-
-    .pillars-grid,
-    .services-grid,
-    .news-grid {
+    .pillars-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 28px;
     }
 
-    .pillar-card,
-    .service-box,
-    .news-card {
+    .pillar-card {
       background-color: var(--white);
       border: 1px solid var(--slate-200);
       border-radius: var(--radius);
@@ -436,94 +401,12 @@
       padding-bottom: 2px;
     }
 
-    .pillar-card h3,
-    .service-box h3,
-    .news-card h3 {
+    .pillar-card h3 {
       font-size: 1.18rem;
       margin-bottom: 10px;
     }
 
-    .service-box {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .service-box > p {
-      font-size: 0.94rem;
-      color: var(--slate-600);
-      margin-bottom: 18px;
-    }
-
-    .service-list {
-      list-style: none;
-      margin-bottom: 22px;
-      flex-grow: 1;
-    }
-
-    .service-list li {
-      font-size: 0.9rem;
-      padding-left: 18px;
-      position: relative;
-      margin-bottom: 8px;
-    }
-
-    .service-list li::before {
-      content: "";
-      width: 6px;
-      height: 6px;
-      background-color: var(--safety-yellow);
-      position: absolute;
-      left: 0;
-      top: 9px;
-    }
-
-    .service-more {
-      font-weight: 700;
-      font-size: 0.9rem;
-      color: var(--navy-900);
-      border-top: 1px solid var(--slate-200);
-      padding-top: 14px;
-    }
-
-    .service-more:hover {
-      color: var(--navy-700);
-    }
-
-    .news-card {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: box-shadow 0.2s ease, transform 0.2s ease;
-    }
-
-    .news-card:hover {
-      box-shadow: var(--shadow-md);
-      transform: translateY(-2px);
-    }
-
-    .news-meta {
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--navy-700);
-      margin-bottom: 10px;
-      display: flex;
-      justify-content: space-between;
-      gap: 8px;
-    }
-
-    .news-card p {
-      font-size: 0.92rem;
-      color: var(--slate-600);
-      margin-bottom: 18px;
-    }
-
-    .news-read-link {
-      font-weight: 700;
-      font-size: 0.88rem;
-      color: var(--navy-900);
-    }
-
-    /* ==================== CTA BANNER ==================== */
+    /* CTA BANNER */
     .cta-banner {
       background-color: var(--navy-900);
       color: var(--white);
@@ -549,7 +432,7 @@
       color: #CBD5E1;
     }
 
-    /* ==================== FOOTER UNIFORME ==================== */
+    /* FOOTER UNIFORME */
     .site-footer {
       background-color: var(--navy-950);
       color: #CBD5E1;
@@ -601,7 +484,11 @@
       color: #94A3B8;
     }
 
-    .footer-legal a {
+    .footer-legal-btn {
+      background: none;
+      border: none;
+      font-family: inherit;
+      font-size: 0.85rem;
       color: #E2E8F0;
       font-weight: 600;
       text-decoration: underline;
@@ -609,11 +496,11 @@
       cursor: pointer;
     }
 
-    .footer-legal a:hover {
+    .footer-legal-btn:hover {
       color: var(--safety-yellow);
     }
 
-    /* ==================== WHATSAPP FLOTANTE ==================== */
+    /* WHATSAPP FLOTANTE */
     .whatsapp-float {
       position: fixed;
       right: 22px;
@@ -645,7 +532,7 @@
       flex-shrink: 0;
     }
 
-    /* ==================== MODAL AVISO DE PRIVACIDAD ==================== */
+    /* MODAL AVISO DE PRIVACIDAD */
     .modal-backdrop {
       display: none;
       position: fixed;
@@ -696,7 +583,7 @@
       font-size: 0.94rem;
     }
 
-    /* ==================== RESPONSIVE ==================== */
+    /* RESPONSIVE */
     .menu-toggle {
       display: none;
       background: none;
@@ -716,9 +603,7 @@
 
     @media (max-width: 960px) {
       .hero-grid,
-      .pillars-grid,
-      .services-grid,
-      .news-grid {
+      .pillars-grid {
         grid-template-columns: 1fr;
       }
 
@@ -784,32 +669,32 @@
         <span>Prevención de Riesgos en Chile · D.S. N° 44 · Ley 21.442 · Protocolos MINSAL</span>
       </div>
       <div class="top-bar-links">
-        <a href="contacto.html">Canales de contacto →</a>
+        <a href="/contacto.html">Canales de contacto →</a>
       </div>
     </div>
   </div>
 
-  <!-- HEADER UNIFORME -->
+  <!-- HEADER UNIFORME (PÁGINAS SEPARADAS) -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="brand-logo" aria-label="Inicio Prevención Smart">
-        <img src="images/Logo%20Fondo%20Claro.jpg"
+      <a href="/index.html" class="brand-logo" aria-label="Ir a Inicio Prevención Smart">
+        <img src="/images/Logo%20Fondo%20Claro.jpg"
              onerror="fixImg(this, 'Logo Fondo Claro.jpg')"
              alt="Prevención Smart - prevencionsmart.cl">
       </a>
 
       <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
         <ul>
-          <li><a href="index.html" class="active">Inicio</a></li>
-          <li><a href="nosotros.html">Nosotros</a></li>
-          <li><a href="servicios.html">Servicios</a></li>
-          <li><a href="actualidad.html">Actualidad</a></li>
-          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="/index.html" class="active">Inicio</a></li>
+          <li><a href="/nosotros.html">Nosotros</a></li>
+          <li><a href="/servicios.html">Servicios</a></li>
+          <li><a href="/actualidad.html">Actualidad</a></li>
+          <li><a href="/contacto.html">Contacto</a></li>
         </ul>
       </nav>
 
       <div class="header-actions">
-        <a href="contacto.html" class="btn btn-primary btn-sm">Cotizar asesoría</a>
+        <a href="/contacto.html" class="btn btn-primary btn-sm">Cotizar asesoría</a>
         <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
           <span></span>
           <span></span>
@@ -820,18 +705,18 @@
   </header>
 
   <main>
-    <!-- HERO / CARTA DE PRESENTACIÓN -->
+    <!-- CARTA DE PRESENTACIÓN -->
     <section class="hero-section">
       <div class="container hero-grid">
         <div class="hero-content">
           <span class="badge-normativa">Consultoría Técnica · Chile</span>
           <h1>Prevención de riesgos clara, rigurosa y alineada con la normativa chilena.</h1>
           <p class="hero-lead">
-            Acompañamos a empresas, administraciones de condominios y proyectos operativos en la implementación del <strong>Decreto Supremo N° 44</strong>, Planes de Emergencia (<strong>Ley 21.442</strong>), Protocolos MINSAL y gestión de subcontratación con respaldo real en terreno.
+            Acompañamos a empresas, administraciones de condominios y proyectos operativos a cumplir con el <strong>Decreto Supremo N° 44</strong>, Planes de Emergencia (<strong>Ley 21.442</strong>), Protocolos MINSAL y gestión de subcontratación con respaldo real en terreno.
           </p>
           <div class="hero-cta-group">
-            <a href="servicios.html" class="btn btn-primary">Conocer servicios</a>
-            <a href="nosotros.html" class="btn btn-outline">Conocer trayectoria</a>
+            <a href="/servicios.html" class="btn btn-primary">Ver nuestros servicios</a>
+            <a href="/nosotros.html" class="btn btn-outline">Conocer trayectoria</a>
           </div>
           <div class="hero-metrics">
             <div class="metric-item">
@@ -847,7 +732,7 @@
 
         <div class="hero-profile-card">
           <div class="profile-photo-wrapper">
-            <img src="images/Cristian1.jpeg"
+            <img src="/images/Cristian1.jpeg"
                  onerror="fixImg(this, 'Cristian1.jpeg')"
                  alt="Cristian Andrés Olmedo Pimentel - Ingeniero en Prevención de Riesgos"
                  loading="eager">
@@ -863,11 +748,11 @@
       </div>
     </section>
 
-    <!-- PILARES DE GESTIÓN -->
+    <!-- METODOLOGÍA DE TRABAJO -->
     <section class="page-section">
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker">Enfoque de trabajo</span>
+          <span class="section-kicker">Estándar de trabajo</span>
           <h2>Control operativo y respaldo real frente a fiscalizaciones</h2>
           <p>Diseñamos sistemas preventivos aplicables a la operación diaria de cada organización, evitando carpetas genéricas que no resisten revisión técnica.</p>
         </div>
@@ -876,97 +761,32 @@
           <article class="pillar-card">
             <div class="pillar-number">01</div>
             <h3>Diagnóstico y Brechas Legales</h3>
-            <p>Levantamiento preciso del estado actual de tu organización o comunidad frente al D.S. N° 44, Código del Trabajo, D.S. N° 594 y Ley 21.442.</p>
+            <p>Levantamiento preciso del estado actual de tu empresa o comunidad frente al D.S. N° 44, Código del Trabajo, D.S. N° 594 y Ley 21.442.</p>
           </article>
 
           <article class="pillar-card">
             <div class="pillar-number">02</div>
             <h3>Documentación Estructurada</h3>
-            <p>Matrices IPER, Reglamentos Internos, planes de reducción de riesgo de desastres y procedimientos claros listos para auditoría.</p>
+            <p>Matrices IPER, Reglamentos Internos, planes de emergencia y procedimientos técnicos diseñados a medida y listos para auditoría.</p>
           </article>
 
           <article class="pillar-card">
             <div class="pillar-number">03</div>
             <h3>Acompañamiento en Terreno</h3>
-            <p>Visitas técnicas programadas, capacitación efectiva a equipos de trabajo, simulacros y seguimiento continuo de mejoras.</p>
+            <p>Visitas técnicas programadas, capacitación efectiva a equipos de trabajo, simulacros y seguimiento continuo de cumplimiento.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- VISTA PREVIA DE SERVICIOS -->
-    <section class="page-section alt-bg">
-      <div class="container">
-        <div class="section-header-row">
-          <div>
-            <span class="section-kicker">Soluciones</span>
-            <h2>Áreas principales de asesoría</h2>
-          </div>
-          <a href="servicios.html" class="link-arrow">Ver todos los servicios →</a>
-        </div>
-
-        <div class="services-grid">
-          <article class="service-box">
-            <h3>Gestión Preventiva y D.S. N° 44</h3>
-            <p>Asesoría periódica para empresas que requieren mantener su sistema de seguridad y salud ocupacional activo y al día.</p>
-            <ul class="service-list">
-              <li>Adecuación íntegra al Decreto Supremo N° 44</li>
-              <li>Matrices de riesgos e implementación ISO 45001</li>
-              <li>Capacitaciones, investigación de accidentes y reportes</li>
-            </ul>
-            <a href="servicios.html" class="service-more">Ver detalles en Servicios →</a>
-          </article>
-
-          <article class="service-box">
-            <h3>Planes de Emergencia (Ley 21.442)</h3>
-            <p>Elaboración y actualización técnica de planes de emergencia y evacuación para condominios, edificios, empresas e instituciones.</p>
-            <ul class="service-list">
-              <li>Cumplimiento Ley de Copropiedad Inmobiliaria</li>
-              <li>Levantamiento de recursos y planos de evacuación</li>
-              <li>Planes de reducción del riesgo de desastres</li>
-            </ul>
-            <a href="servicios.html" class="service-more">Ver detalles en Servicios →</a>
-          </article>
-
-          <article class="service-box">
-            <h3>Protocolos MINSAL y Subcontratación</h3>
-            <p>Vigilancia normativa de salud ocupacional y control eficiente de contratistas bajo Ley 20.123.</p>
-            <ul class="service-list">
-              <li>Implementación y seguimiento de Protocolos MINSAL</li>
-              <li>Administración de plataformas de subcontratación</li>
-              <li>Carpetas de arranque y auditorías de cumplimiento</li>
-            </ul>
-            <a href="servicios.html" class="service-more">Ver detalles en Servicios →</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ÚLTIMAS PUBLICACIONES DE ACTUALIDAD (CONECTADO A /actualidad/) -->
-    <section class="page-section">
-      <div class="container">
-        <div class="section-header-row">
-          <div>
-            <span class="section-kicker">Actualidad Normativa</span>
-            <h2>Publicaciones y guías técnicas</h2>
-          </div>
-          <a href="actualidad.html" class="link-arrow">Ir a Actualidad →</a>
-        </div>
-
-        <div class="news-grid" id="home-news-feed">
-          <p>Cargando publicaciones normativas...</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- BLOQUE DE REDIRECCIÓN A CONTACTO (SIN FORMULARIO AQUÍ) -->
+    <!-- LLAMADO FINAL HACIA PÁGINA CONTACTO -->
     <section class="cta-banner">
       <div class="container cta-banner-inner">
         <div>
           <h2>¿Necesitas poner al día la prevención de riesgos de tu empresa o comunidad?</h2>
-          <p>Revisa nuestros canales directos de atención para coordinar un diagnóstico inicial.</p>
+          <p>Accede a nuestros canales directos para coordinar una evaluación técnica inicial.</p>
         </div>
-        <a href="contacto.html" class="btn btn-accent">Ir a Contacto</a>
+        <a href="/contacto.html" class="btn btn-accent">Ir a Contacto →</a>
       </div>
     </section>
   </main>
@@ -976,7 +796,7 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <img src="images/Logo%20Fondo%20Oscuro.jpg"
+          <img src="/images/Logo%20Fondo%20Oscuro.jpg"
                onerror="fixImg(this, 'Logo Fondo Oscuro.jpg')"
                alt="Prevención Smart"
                class="footer-logo">
@@ -986,20 +806,20 @@
         <div class="footer-col">
           <h4>Navegación</h4>
           <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="nosotros.html">Nosotros</a></li>
-            <li><a href="servicios.html">Servicios</a></li>
-            <li><a href="actualidad.html">Actualidad</a></li>
-            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="/index.html">Inicio</a></li>
+            <li><a href="/nosotros.html">Nosotros</a></li>
+            <li><a href="/servicios.html">Servicios</a></li>
+            <li><a href="/actualidad.html">Actualidad</a></li>
+            <li><a href="/contacto.html">Contacto</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
           <h4>Servicios</h4>
           <ul>
-            <li><a href="servicios.html">Gestión D.S. N° 44</a></li>
-            <li><a href="servicios.html">Planes Ley 21.442</a></li>
-            <li><a href="servicios.html">Protocolos MINSAL</a></li>
+            <li><a href="/servicios.html">Gestión D.S. N° 44</a></li>
+            <li><a href="/servicios.html">Planes Ley 21.442</a></li>
+            <li><a href="/servicios.html">Protocolos MINSAL</a></li>
           </ul>
         </div>
 
@@ -1008,15 +828,15 @@
           <ul>
             <li><span>prevencionsmart.cl</span></li>
             <li><a href="https://wa.me/56968788029?text=Hola%20Prevenci%C3%B3n%20Smart%2C%20quisiera%20consultar%20por%20una%20asesor%C3%ADa." target="_blank" rel="noopener noreferrer">WhatsApp +56 9 6878 8029</a></li>
-            <li><a href="contacto.html">Ver canales de contacto</a></li>
+            <li><a href="/contacto.html">Ver canales de contacto</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
         <p>© <span id="current-year">2026</span> Prevención Smart (prevencionsmart.cl). Todos los derechos reservados.</p>
-        <div class="footer-legal">
-          <a href="#aviso-privacidad" id="open-privacy">Aviso de Privacidad</a>
+        <div>
+          <button type="button" class="footer-legal-btn" id="open-privacy">Aviso de Privacidad</button>
         </div>
       </div>
     </div>
@@ -1066,8 +886,7 @@
       const openPrivacy = document.getElementById('open-privacy');
       const closePrivacy = document.getElementById('close-privacy');
       if (openPrivacy && privacyModal && closePrivacy) {
-        openPrivacy.addEventListener('click', (e) => {
-          e.preventDefault();
+        openPrivacy.addEventListener('click', () => {
           privacyModal.classList.add('is-open');
         });
         closePrivacy.addEventListener('click', () => privacyModal.classList.remove('is-open'));
@@ -1075,104 +894,7 @@
           if (e.target === privacyModal) privacyModal.classList.remove('is-open');
         });
       }
-
-      cargarUltimasPublicaciones();
     });
-
-    async function cargarUltimasPublicaciones() {
-      const container = document.getElementById('home-news-feed');
-      if (!container) return;
-
-      const owner = 'cristianolmedop-prevencion';
-      const repo = 'prevencionderiesgos';
-      const folder = 'actualidad';
-      const apiUrl = `https://api.github.com/repos/${owner}/${repo}/contents/${folder}`;
-
-      try {
-        const res = await fetch(apiUrl);
-        if (!res.ok) throw new Error('Carpeta actualidad pendiente');
-
-        const files = await res.json();
-        const htmlFiles = files
-          .filter(f => f.type === 'file' && f.name.endsWith('.html'))
-          .sort((a, b) => b.name.localeCompare(a.name))
-          .slice(0, 3);
-
-        if (!htmlFiles.length) {
-          container.innerHTML = obtenerTarjetasBase();
-          return;
-        }
-
-        const articles = await Promise.all(
-          htmlFiles.map(async (file) => {
-            const pageRes = await fetch(`${folder}/${file.name}`);
-            const htmlText = await pageRes.text();
-            const doc = new DOMParser().parseFromString(htmlText, 'text/html');
-            return {
-              url: `${folder}/${file.name}`,
-              title: doc.querySelector('title')?.textContent?.split('|')[0]?.trim() || file.name.replace('.html', ''),
-              summary: doc.querySelector('meta[name="description"]')?.getAttribute('content') || 'Revisa el análisis técnico y normativo completo.',
-              date: doc.querySelector('meta[name="date"]')?.getAttribute('content') || 'Actualidad',
-              category: doc.querySelector('meta[name="category"]')?.getAttribute('content') || 'Normativa Chile'
-            };
-          })
-        );
-
-        container.innerHTML = articles.map(art => `
-          <article class="news-card">
-            <div>
-              <div class="news-meta">
-                <span>${art.category}</span>
-                <span>${art.date}</span>
-              </div>
-              <h3><a href="${art.url}">${art.title}</a></h3>
-              <p>${art.summary}</p>
-            </div>
-            <a href="${art.url}" class="news-read-link">Leer publicación →</a>
-          </article>
-        `).join('');
-      } catch (err) {
-        container.innerHTML = obtenerTarjetasBase();
-      }
-    }
-
-    function obtenerTarjetasBase() {
-      return `
-        <article class="news-card">
-          <div>
-            <div class="news-meta">
-              <span>Gestión Preventiva</span>
-              <span>D.S. N° 44</span>
-            </div>
-            <h3>Aplicación del Decreto Supremo N° 44 en empresas</h3>
-            <p>Ejes obligatorios del reglamento de gestión preventiva de riesgos laborales, matrices IPER y participación de las personas trabajadoras.</p>
-          </div>
-          <a href="actualidad.html" class="news-read-link">Ver en Actualidad →</a>
-        </article>
-        <article class="news-card">
-          <div>
-            <div class="news-meta">
-              <span>Copropiedad Inmobiliaria</span>
-              <span>Ley N° 21.442</span>
-            </div>
-            <h3>Planes de Emergencia para edificios y condominios</h3>
-            <p>Exigencias técnicas de elaboración, planos de evacuación y actualización anual para comunidades y administraciones.</p>
-          </div>
-          <a href="actualidad.html" class="news-read-link">Ver en Actualidad →</a>
-        </article>
-        <article class="news-card">
-          <div>
-            <div class="news-meta">
-              <span>Salud Ocupacional</span>
-              <span>MINSAL / SUSESO</span>
-            </div>
-            <h3>Protocolos de vigilancia y riesgo psicosocial CEAL-SM</h3>
-            <p>Lineamientos prácticos para implementar vigilancia ambiental y de salud de los trabajadores sin brechas ante fiscalizaciones.</p>
-          </div>
-          <a href="actualidad.html" class="news-read-link">Ver en Actualidad →</a>
-        </article>
-      `;
-    }
   </script>
 </body>
 </html>
