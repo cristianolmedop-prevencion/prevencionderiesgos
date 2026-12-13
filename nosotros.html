@@ -10,13 +10,12 @@
   <!-- Open Graph -->
   <meta property="og:title" content="Nosotros | Cristian Andrés Olmedo Pimentel · Prevención Smart">
   <meta property="og:description" content="Ingeniero y Asesor en Prevención de Riesgos con más de una década de experiencia en cumplimiento normativo, D.S. 44, Ley 21.442 e ISO 45001.">
-  <meta property="og:image" content="/images/Cristian1.jpeg">
-  <meta property="og:url" content="https://prevencionsmart.cl/nosotros.html">
+  <meta property="og:image" content="https://www.prevencionsmart.cl/images/Cristian1.jpeg">
+  <meta property="og:url" content="https://www.prevencionsmart.cl/nosotros.html">
   <meta property="og:type" content="profile">
 
   <!-- Favicon -->
-  <link rel="icon" href="/images/Logo%20Favicon.jpg">
-  <link rel="shortcut icon" href="images/Logo%20Favicon.jpg">
+  <link rel="icon" type="image/jpeg" href="/images/Logo%20Favicon.jpg">
   <link rel="apple-touch-icon" href="/images/Logo%20Favicon.jpg">
 
   <!-- Tipografía corporativa -->
@@ -24,13 +23,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Respaldo automático de rutas de imagen para Cloudflare / GitHub / Local -->
   <script>
     function fixImg(img, filename) {
       var enc = encodeURIComponent(filename);
       var fallbacks = [
-        '/images/' + enc,
-        'images/' + filename,
+        'images/' + enc,
         '/images/' + filename,
         'https://raw.githubusercontent.com/cristianolmedop-prevencion/prevencionderiesgos/main/images/' + enc
       ];
@@ -69,10 +66,6 @@
       padding: 0;
     }
 
-    html {
-      scroll-behavior: smooth;
-    }
-
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       color: var(--slate-700);
@@ -104,7 +97,7 @@
       padding: 0 24px;
     }
 
-    /* ==================== TOP BAR ==================== */
+    /* TOP BAR */
     .top-bar {
       background-color: var(--navy-950);
       color: #CBD5E1;
@@ -130,7 +123,7 @@
       color: var(--safety-yellow);
     }
 
-    /* ==================== HEADER UNIFORME ==================== */
+    /* HEADER UNIFORME */
     .site-header {
       background-color: var(--white);
       border-bottom: 1px solid var(--slate-200);
@@ -189,7 +182,7 @@
       gap: 14px;
     }
 
-    /* ==================== BOTONES ==================== */
+    /* BOTONES */
     .btn {
       display: inline-flex;
       align-items: center;
@@ -227,7 +220,7 @@
       background-color: var(--safety-yellow-hover);
     }
 
-    /* ==================== ENCABEZADO DE PÁGINA ==================== */
+    /* ENCABEZADO DE PÁGINA */
     .page-hero {
       background-color: var(--surface-bg);
       padding: 56px 0 48px;
@@ -259,7 +252,7 @@
       max-width: 760px;
     }
 
-    /* ==================== CURRÍCULUM / PERFIL ==================== */
+    /* CURRÍCULUM / PERFIL */
     .cv-section {
       padding: 68px 0 84px;
     }
@@ -460,7 +453,7 @@
       color: var(--navy-900);
     }
 
-    /* ==================== BLOQUE REDIRECCIÓN A CONTACTO ==================== */
+    /* BLOQUE REDIRECCIÓN A CONTACTO */
     .cta-banner {
       background-color: var(--navy-900);
       color: var(--white);
@@ -486,7 +479,7 @@
       color: #CBD5E1;
     }
 
-    /* ==================== FOOTER UNIFORME ==================== */
+    /* FOOTER UNIFORME */
     .site-footer {
       background-color: var(--navy-950);
       color: #CBD5E1;
@@ -538,7 +531,11 @@
       color: #94A3B8;
     }
 
-    .footer-legal a {
+    .footer-legal-btn {
+      background: none;
+      border: none;
+      font-family: inherit;
+      font-size: 0.85rem;
       color: #E2E8F0;
       font-weight: 600;
       text-decoration: underline;
@@ -546,11 +543,11 @@
       cursor: pointer;
     }
 
-    .footer-legal a:hover {
+    .footer-legal-btn:hover {
       color: var(--safety-yellow);
     }
 
-    /* ==================== WHATSAPP FLOTANTE ==================== */
+    /* WHATSAPP FLOTANTE */
     .whatsapp-float {
       position: fixed;
       right: 22px;
@@ -582,7 +579,7 @@
       flex-shrink: 0;
     }
 
-    /* ==================== MODAL AVISO DE PRIVACIDAD ==================== */
+    /* MODAL AVISO DE PRIVACIDAD */
     .modal-backdrop {
       display: none;
       position: fixed;
@@ -633,7 +630,7 @@
       font-size: 0.94rem;
     }
 
-    /* ==================== RESPONSIVE ==================== */
+    /* RESPONSIVE */
     .menu-toggle {
       display: none;
       background: none;
@@ -719,32 +716,32 @@
         <span>Prevención de Riesgos en Chile · D.S. N° 44 · Ley 21.442 · Protocolos MINSAL</span>
       </div>
       <div class="top-bar-links">
-        <a href="contacto.html">Canales de contacto →</a>
+        <a href="/contacto.html">Canales de contacto →</a>
       </div>
     </div>
   </div>
 
-  <!-- HEADER UNIFORME -->
+  <!-- HEADER UNIFORME (PÁGINAS SEPARADAS) -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="brand-logo" aria-label="Inicio Prevención Smart">
-        <img src="images/Logo%20Fondo%20Claro.jpg"
+      <a href="/index.html" class="brand-logo" aria-label="Ir a Inicio Prevención Smart">
+        <img src="/images/Logo%20Fondo%20Claro.jpg"
              onerror="fixImg(this, 'Logo Fondo Claro.jpg')"
              alt="Prevención Smart - prevencionsmart.cl">
       </a>
 
       <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
         <ul>
-          <li><a href="index.html">Inicio</a></li>
-          <li><a href="nosotros.html" class="active">Nosotros</a></li>
-          <li><a href="servicios.html">Servicios</a></li>
-          <li><a href="actualidad.html">Actualidad</a></li>
-          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="/index.html">Inicio</a></li>
+          <li><a href="/nosotros.html" class="active">Nosotros</a></li>
+          <li><a href="/servicios.html">Servicios</a></li>
+          <li><a href="/actualidad.html">Actualidad</a></li>
+          <li><a href="/contacto.html">Contacto</a></li>
         </ul>
       </nav>
 
       <div class="header-actions">
-        <a href="contacto.html" class="btn btn-primary btn-sm">Cotizar asesoría</a>
+        <a href="/contacto.html" class="btn btn-primary btn-sm">Cotizar asesoría</a>
         <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
           <span></span>
           <span></span>
@@ -768,10 +765,9 @@
     <section class="cv-section">
       <div class="container">
         <div class="cv-top-grid">
-          <!-- Tarjeta Fotográfica -->
           <aside class="cv-photo-card" aria-label="Ficha profesional">
             <div class="cv-photo-frame">
-              <img src="images/Cristian1.jpeg"
+              <img src="/images/Cristian1.jpeg"
                    onerror="fixImg(this, 'Cristian1.jpeg')"
                    alt="Cristian Andrés Olmedo Pimentel - Asesor en Prevención de Riesgos"
                    loading="eager">
@@ -792,7 +788,6 @@
             </div>
           </aside>
 
-          <!-- Perfil Profesional y Especialidades -->
           <div class="cv-right-stack">
             <div class="about-box">
               <h2>Perfil profesional</h2>
@@ -815,7 +810,6 @@
           </div>
         </div>
 
-        <!-- EXPERIENCIA, EDUCACIÓN Y CERTIFICACIONES -->
         <div class="cv-bottom-grid">
           <div class="about-box">
             <h2>Experiencia laboral</h2>
@@ -889,14 +883,14 @@
       </div>
     </section>
 
-    <!-- BLOQUE QUE DIRIGE A LOS CANALES DE CONTACTO (SIN FORMULARIO AQUÍ) -->
+    <!-- BLOQUE QUE DIRIGE A PÁGINA CONTACTO -->
     <section class="cta-banner">
       <div class="container cta-banner-inner">
         <div>
           <h2>¿Deseas coordinar una asesoría o evaluación preventiva directa?</h2>
           <p>Accede a nuestros canales de atención para conversar sobre los requerimientos de tu organización.</p>
         </div>
-        <a href="contacto.html" class="btn btn-accent">Ver canales de contacto →</a>
+        <a href="/contacto.html" class="btn btn-accent">Ir a Contacto →</a>
       </div>
     </section>
   </main>
@@ -906,7 +900,7 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <img src="images/Logo%20Fondo%20Oscuro.jpg"
+          <img src="/images/Logo%20Fondo%20Oscuro.jpg"
                onerror="fixImg(this, 'Logo Fondo Oscuro.jpg')"
                alt="Prevención Smart"
                class="footer-logo">
@@ -916,20 +910,20 @@
         <div class="footer-col">
           <h4>Navegación</h4>
           <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="nosotros.html">Nosotros</a></li>
-            <li><a href="servicios.html">Servicios</a></li>
-            <li><a href="actualidad.html">Actualidad</a></li>
-            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="/index.html">Inicio</a></li>
+            <li><a href="/nosotros.html">Nosotros</a></li>
+            <li><a href="/servicios.html">Servicios</a></li>
+            <li><a href="/actualidad.html">Actualidad</a></li>
+            <li><a href="/contacto.html">Contacto</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
           <h4>Servicios</h4>
           <ul>
-            <li><a href="servicios.html">Gestión D.S. N° 44</a></li>
-            <li><a href="servicios.html">Planes Ley 21.442</a></li>
-            <li><a href="servicios.html">Protocolos MINSAL</a></li>
+            <li><a href="/servicios.html">Gestión D.S. N° 44</a></li>
+            <li><a href="/servicios.html">Planes Ley 21.442</a></li>
+            <li><a href="/servicios.html">Protocolos MINSAL</a></li>
           </ul>
         </div>
 
@@ -938,15 +932,15 @@
           <ul>
             <li><span>prevencionsmart.cl</span></li>
             <li><a href="https://wa.me/56968788029?text=Hola%20Prevenci%C3%B3n%20Smart%2C%20quisiera%20consultar%20por%20una%20asesor%C3%ADa." target="_blank" rel="noopener noreferrer">WhatsApp +56 9 6878 8029</a></li>
-            <li><a href="contacto.html">Ver canales de contacto</a></li>
+            <li><a href="/contacto.html">Ver canales de contacto</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
         <p>© <span id="current-year">2026</span> Prevención Smart (prevencionsmart.cl). Todos los derechos reservados.</p>
-        <div class="footer-legal">
-          <a href="#aviso-privacidad" id="open-privacy">Aviso de Privacidad</a>
+        <div>
+          <button type="button" class="footer-legal-btn" id="open-privacy">Aviso de Privacidad</button>
         </div>
       </div>
     </div>
@@ -996,8 +990,7 @@
       const openPrivacy = document.getElementById('open-privacy');
       const closePrivacy = document.getElementById('close-privacy');
       if (openPrivacy && privacyModal && closePrivacy) {
-        openPrivacy.addEventListener('click', (e) => {
-          e.preventDefault();
+        openPrivacy.addEventListener('click', () => {
           privacyModal.classList.add('is-open');
         });
         closePrivacy.addEventListener('click', () => privacyModal.classList.remove('is-open'));
