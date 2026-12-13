@@ -3,17 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <!-- === METADATOS QUE ACTUALIDAD.HTML LEE AUTOMÁTICAMENTE === -->
-  <title>Claves prácticas para implementar el Decreto Supremo N° 44 en empresas | Prevención Smart</title>
-  <meta name="post-title" content="Claves prácticas para implementar el Decreto Supremo N° 44 en tu empresa">
-  <meta name="description" content="Revisa las obligaciones centrales del reglamento de gestión preventiva de riesgos laborales en Chile: matriz MIPER, participación de trabajadores y trazabilidad ante fiscalizaciones.">
-  <meta name="category" content="Decreto Supremo N° 44">
-  <meta name="date" content="2026-12-13">
-  <!-- Si algún artículo lleva foto propia, pon su ruta aquí (ej: /images/mi-foto.jpg). Si lo dejas vacío, se muestra limpio sin foto -->
-  <meta name="post-image" content="">
-
+  <title>Actualidad | Prevención Smart · Normativa y Prevención de Riesgos en Chile</title>
+  <meta name="description" content="Publicaciones técnicas, análisis normativo y guías prácticas sobre Decreto Supremo N° 44, Ley 21.442 para condominios, Protocolos MINSAL y seguridad laboral en Chile.">
   <meta name="author" content="Cristian Andrés Olmedo Pimentel - Prevención Smart">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Actualidad | Prevención Smart · Prevención de Riesgos en Chile">
+  <meta property="og:description" content="Guías prácticas, actualizaciones legales y criterios técnicos de prevención de riesgos en Chile.">
+  <meta property="og:image" content="https://www.prevencionsmart.cl/images/Logo%20Fondo%20Claro.jpg">
+  <meta property="og:url" content="https://www.prevencionsmart.cl/actualidad.html">
+  <meta property="og:type" content="website">
 
   <!-- Favicon -->
   <link rel="icon" type="image/jpeg" href="/images/Logo%20Favicon.jpg">
@@ -29,7 +28,7 @@
       var enc = encodeURIComponent(filename);
       var fallbacks = [
         '/images/' + enc,
-        '../images/' + enc,
+        'images/' + enc,
         '/images/' + filename,
         'https://raw.githubusercontent.com/cristianolmedop-prevencion/prevencionderiesgos/main/images/' + enc
       ];
@@ -73,14 +72,14 @@
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       color: var(--slate-700);
       background-color: var(--white);
-      line-height: 1.72;
+      line-height: 1.65;
       -webkit-font-smoothing: antialiased;
     }
 
     h1, h2, h3, h4 {
       font-family: 'Plus Jakarta Sans', sans-serif;
       color: var(--navy-900);
-      line-height: 1.25;
+      line-height: 1.24;
     }
 
     a {
@@ -100,7 +99,7 @@
       padding: 0 24px;
     }
 
-    /* TOP BAR & HEADER UNIFORME */
+    /* ==================== TOP BAR ==================== */
     .top-bar {
       background-color: var(--navy-950);
       color: #CBD5E1;
@@ -126,6 +125,7 @@
       color: var(--safety-yellow);
     }
 
+    /* ==================== HEADER UNIFORME ==================== */
     .site-header {
       background-color: var(--white);
       border-bottom: 1px solid var(--slate-200);
@@ -184,6 +184,7 @@
       gap: 14px;
     }
 
+    /* ==================== BOTONES ==================== */
     .btn {
       display: inline-flex;
       align-items: center;
@@ -215,159 +216,356 @@
     .btn-accent {
       background-color: var(--safety-yellow);
       color: var(--navy-950);
+      font-weight: 700;
     }
 
     .btn-accent:hover {
       background-color: var(--safety-yellow-hover);
     }
 
-    /* ESTILO EDITORIAL DE ARTÍCULO */
-    .article-header {
-      background-color: var(--surface-bg);
-      padding: 48px 0 44px;
+    /* ==================== CABECERA DE PÁGINA ==================== */
+    .page-hero {
+      background: linear-gradient(180deg, var(--surface-bg) 0%, var(--white) 100%);
+      padding: 56px 0 44px;
       border-bottom: 1px solid var(--slate-200);
     }
 
-    .article-shell {
-      max-width: 800px;
-      margin: 0 auto;
-    }
-
-    .back-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 0.88rem;
-      font-weight: 700;
-      color: var(--navy-700);
-      margin-bottom: 20px;
-    }
-
-    .back-link:hover {
-      color: var(--navy-900);
-      text-decoration: underline;
-    }
-
-    .article-meta-row {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      flex-wrap: wrap;
-      margin-bottom: 16px;
-    }
-
-    .article-category-badge {
+    .section-kicker {
       display: inline-block;
-      font-size: 0.76rem;
+      font-size: 0.8rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.06em;
       color: var(--navy-900);
       background-color: rgba(11, 29, 54, 0.08);
       border-left: 3px solid var(--safety-yellow);
-      padding: 4px 11px;
+      padding: 5px 12px;
+      margin-bottom: 14px;
     }
 
-    .article-date-text {
-      font-size: 0.88rem;
-      color: var(--slate-500);
-      font-weight: 500;
-    }
-
-    .article-header h1 {
-      font-size: clamp(1.75rem, 3.2vw, 2.45rem);
+    .page-hero h1 {
+      font-size: clamp(1.9rem, 3.2vw, 2.55rem);
       font-weight: 800;
-      margin-bottom: 16px;
+      margin-bottom: 12px;
       letter-spacing: -0.02em;
     }
 
-    .article-lead {
-      font-size: 1.1rem;
+    .page-hero p {
+      font-size: 1.05rem;
       color: var(--slate-600);
+      max-width: 760px;
     }
 
-    .article-main {
-      padding: 52px 0 76px;
+    /* ==================== BARRA DE FILTROS Y BUSCADOR ==================== */
+    .toolbar-section {
+      background-color: var(--white);
+      border-bottom: 1px solid var(--slate-200);
+      padding: 20px 0;
     }
 
-    .article-content h2 {
-      font-size: 1.4rem;
-      margin: 34px 0 14px;
-    }
-
-    .article-content h2:first-child {
-      margin-top: 0;
-    }
-
-    .article-content p {
-      margin-bottom: 18px;
-      font-size: 1rem;
-    }
-
-    .article-content ul {
-      margin: 0 0 22px 20px;
-    }
-
-    .article-content li {
-      margin-bottom: 10px;
-    }
-
-    .callout-box {
-      background-color: var(--surface-bg);
-      border: 1px solid var(--slate-200);
-      border-left: 4px solid var(--navy-900);
-      border-radius: var(--radius);
-      padding: 22px 24px;
-      margin: 28px 0;
-    }
-
-    .callout-box strong {
-      display: block;
-      color: var(--navy-900);
-      margin-bottom: 6px;
-    }
-
-    .author-box {
-      margin-top: 44px;
-      padding: 24px;
-      background-color: var(--surface-bg);
-      border: 1px solid var(--slate-200);
-      border-radius: var(--radius);
+    .toolbar-inner {
       display: flex;
-      align-items: center;
       justify-content: space-between;
+      align-items: center;
       gap: 20px;
       flex-wrap: wrap;
     }
 
-    .author-info {
+    .category-filters {
       display: flex;
       align-items: center;
-      gap: 16px;
+      gap: 8px;
+      flex-wrap: wrap;
     }
 
-    .author-avatar {
-      width: 60px;
-      height: 60px;
-      border-radius: 50%;
-      object-fit: cover;
-      object-position: center top;
-      border: 2px solid var(--navy-900);
-      flex-shrink: 0;
+    .filter-pill {
+      background-color: var(--surface-bg);
+      border: 1px solid var(--slate-200);
+      color: var(--slate-700);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.84rem;
+      padding: 7px 14px;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: all 0.18s ease;
     }
 
-    .author-info strong {
-      display: block;
+    .filter-pill:hover {
+      border-color: var(--navy-900);
       color: var(--navy-900);
-      font-size: 0.98rem;
     }
 
-    .author-info span {
-      font-size: 0.85rem;
+    .filter-pill.is-active {
+      background-color: var(--navy-900);
+      border-color: var(--navy-900);
+      color: var(--white);
+    }
+
+    .search-box {
+      position: relative;
+      min-width: 270px;
+      flex: 0 1 320px;
+    }
+
+    .search-box svg {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 17px;
+      height: 17px;
+      stroke: var(--slate-500);
+      fill: none;
+      stroke-width: 2;
+      pointer-events: none;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 9px 14px 9px 38px;
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius);
+      font-family: inherit;
+      font-size: 0.9rem;
+      color: var(--navy-900);
+      background-color: var(--surface-bg);
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--navy-700);
+      background-color: var(--white);
+    }
+
+    /* ==================== LISTADO DE PUBLICACIONES ==================== */
+    .feed-section {
+      padding: 56px 0 88px;
+      min-height: 380px;
+      background-color: var(--surface-bg);
+      border-bottom: 1px solid var(--slate-200);
+    }
+
+    .feed-status-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      font-size: 0.86rem;
+      color: var(--slate-500);
+      font-weight: 500;
+    }
+
+    .articles-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .article-card {
+      background-color: var(--white);
+      border: 1px solid var(--slate-200);
+      border-top: 3px solid var(--navy-900);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .article-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-top-color: var(--safety-yellow);
+    }
+
+    .article-card.is-latest {
+      border-top-color: var(--safety-yellow);
+    }
+
+    .article-thumb {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background-color: var(--navy-900);
+      overflow: hidden;
+      border-bottom: 1px solid var(--slate-100);
+    }
+
+    .article-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    .article-card:hover .article-thumb img {
+      transform: scale(1.03);
+    }
+
+    .article-body {
+      padding: 26px 24px 24px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .article-meta-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .article-category {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--navy-900);
+      background-color: rgba(11, 29, 54, 0.07);
+      padding: 4px 9px;
+      border-radius: 4px;
+    }
+
+    .latest-badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      background-color: rgba(244, 180, 0, 0.2);
+      color: var(--navy-950);
+      padding: 3px 8px;
+      border-radius: 4px;
+      margin-left: 4px;
+    }
+
+    .article-date {
+      font-size: 0.8rem;
+      color: var(--slate-500);
+      font-weight: 500;
+    }
+
+    .article-card h2 {
+      font-size: 1.18rem;
+      margin-bottom: 10px;
+      line-height: 1.32;
+    }
+
+    .article-card h2 a:hover {
+      color: var(--navy-700);
+    }
+
+    .article-summary {
+      font-size: 0.92rem;
       color: var(--slate-600);
+      margin-bottom: 22px;
+      flex-grow: 1;
     }
 
-    /* FOOTER, WHATSAPP Y MODAL */
+    .article-footer {
+      padding-top: 14px;
+      border-top: 1px solid var(--slate-100);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .reading-time {
+      font-size: 0.79rem;
+      color: var(--slate-500);
+      font-weight: 500;
+    }
+
+    .read-more-link {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--navy-900);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .article-card:hover .read-more-link {
+      color: var(--navy-700);
+    }
+
+    /* Estados de carga y sin resultados */
+    .state-box {
+      grid-column: 1 / -1;
+      background-color: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius);
+      padding: 48px 28px;
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto;
+      width: 100%;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .state-box h3 {
+      font-size: 1.22rem;
+      margin-bottom: 8px;
+    }
+
+    .state-box p {
+      font-size: 0.94rem;
+      color: var(--slate-600);
+      margin-bottom: 20px;
+    }
+
+    .loading-spinner {
+      width: 34px;
+      height: 34px;
+      border: 3px solid var(--slate-200);
+      border-top-color: var(--navy-900);
+      border-radius: 50%;
+      margin: 0 auto 16px;
+      animation: spin 0.75s linear infinite;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    /* ==================== CTA BANNER ==================== */
+    .cta-banner {
+      background-color: var(--navy-900);
+      color: var(--white);
+      padding: 60px 0;
+    }
+
+    .cta-banner-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+
+    .cta-banner h2 {
+      color: var(--white);
+      font-size: clamp(1.45rem, 2.4vw, 1.95rem);
+      margin-bottom: 8px;
+      max-width: 680px;
+    }
+
+    .cta-banner p {
+      color: #CBD5E1;
+    }
+
+    /* ==================== FOOTER UNIFORME ==================== */
     .site-footer {
       background-color: var(--navy-950);
       color: #CBD5E1;
@@ -431,6 +629,11 @@
       cursor: pointer;
     }
 
+    .footer-legal-btn:hover {
+      color: var(--safety-yellow);
+    }
+
+    /* ==================== WHATSAPP FLOTANTE ==================== */
     .whatsapp-float {
       position: fixed;
       right: 22px;
@@ -447,14 +650,22 @@
       padding: 12px 18px;
       border-radius: 50px;
       box-shadow: 0 8px 22px rgba(7, 19, 36, 0.25);
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .whatsapp-float:hover {
+      background-color: var(--whatsapp-hover);
+      transform: translateY(-2px);
     }
 
     .whatsapp-float svg {
       width: 22px;
       height: 22px;
       fill: currentColor;
+      flex-shrink: 0;
     }
 
+    /* ==================== MODAL AVISO DE PRIVACIDAD ==================== */
     .modal-backdrop {
       display: none;
       position: fixed;
@@ -475,8 +686,11 @@
       color: var(--slate-700);
       max-width: 680px;
       width: 100%;
+      max-height: 85vh;
+      overflow-y: auto;
       border-radius: var(--radius);
       padding: 32px;
+      box-shadow: var(--shadow-md);
     }
 
     .modal-header {
@@ -494,6 +708,7 @@
       font-size: 1.5rem;
       cursor: pointer;
       color: var(--navy-900);
+      line-height: 1;
     }
 
     .modal-box p {
@@ -501,6 +716,7 @@
       font-size: 0.94rem;
     }
 
+    /* ==================== RESPONSIVE ==================== */
     .menu-toggle {
       display: none;
       background: none;
@@ -519,6 +735,11 @@
     }
 
     @media (max-width: 960px) {
+      .articles-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+      }
+
       .footer-grid {
         grid-template-columns: 1fr 1fr;
       }
@@ -553,6 +774,14 @@
         gap: 14px;
       }
 
+      .search-box {
+        flex: 1 1 100%;
+      }
+
+      .articles-grid {
+        grid-template-columns: 1fr;
+      }
+
       .footer-grid {
         grid-template-columns: 1fr;
       }
@@ -582,7 +811,7 @@
     </div>
   </div>
 
-  <!-- HEADER UNIFORME -->
+  <!-- HEADER UNIFORME (PÁGINAS SEPARADAS) -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="/index.html" class="brand-logo" aria-label="Ir a Inicio Prevención Smart">
@@ -613,61 +842,63 @@
   </header>
 
   <main>
-    <article>
-      <header class="article-header">
-        <div class="container">
-          <div class="article-shell">
-            <a href="/actualidad.html" class="back-link">← Volver a Actualidad</a>
-            <div class="article-meta-row">
-              <span class="article-category-badge">Decreto Supremo N° 44</span>
-              <time class="article-date-text" datetime="2026-12-13">13 de diciembre de 2026</time>
-            </div>
-            <h1>Claves prácticas para implementar el Decreto Supremo N° 44 en tu empresa</h1>
-            <p class="article-lead">El reglamento de gestión preventiva exige pasar de carpetas estáticas a sistemas vivos, proporcionales al tamaño de cada organización y verificables en terreno.</p>
-          </div>
+    <!-- CABECERA ACTUALIDAD -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-kicker">Actualidad · Normativa y Gestión Preventiva</span>
+        <h1>Publicaciones, análisis técnico y novedades normativas</h1>
+        <p>Guías prácticas, actualizaciones legales y criterios aplicados para apoyar el cumplimiento preventivo de empresas, contratistas y comunidades en Chile.</p>
+      </div>
+    </section>
+
+    <!-- FILTROS AUTOMÁTICOS Y BUSCADOR -->
+    <section class="toolbar-section" aria-label="Filtros de publicaciones">
+      <div class="container toolbar-inner">
+        <div class="category-filters" id="category-filters">
+          <button type="button" class="filter-pill is-active" data-category="ALL">Todas</button>
         </div>
-      </header>
 
-      <div class="article-main">
-        <div class="container">
-          <div class="article-shell article-content">
-            <h2>1. De la documentación aislada al Sistema de Gestión SST</h2>
-            <p>El Decreto Supremo N° 44 unificó y modernizó la gestión preventiva en Chile, estableciendo que toda entidad empleadora debe estructurar su prevención de forma sistemática, diferenciando exigencias según su dotación de personas trabajadoras, pero manteniendo un estándar común de protección efectiva.</p>
-            <p>En fiscalizaciones de SEREMI de Salud y de la Dirección del Trabajo, ya no basta con exhibir un Reglamento Interno genérico: la autoridad verifica coherencia entre los peligros reales del puesto de trabajo y las medidas operativas aplicadas.</p>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <input type="search"
+                 id="search-input"
+                 class="search-input"
+                 placeholder="Buscar por normativa, tema o palabra clave..."
+                 aria-label="Buscar publicaciones">
+        </div>
+      </div>
+    </section>
 
-            <h2>2. Cuatro pilares que toda empresa debe mantener al día</h2>
-            <ul>
-              <li><strong>Matriz de Identificación de Peligros y Evaluación de Riesgos (MIPER):</strong> Levantada sobre procesos reales, revisada periódicamente e incorporando factores ergonómicos, psicosociales y enfoque de género.</li>
-              <li><strong>Programa de Trabajo Preventivo:</strong> Con plazos concretos, responsables asignados y evidencia de cumplimiento verificable.</li>
-              <li><strong>Información y capacitación efectiva:</strong> Registros claros de inducción sobre riesgos específicos del cargo y procedimientos seguros de trabajo.</li>
-              <li><strong>Gestión de emergencias y desastres:</strong> Planes operativos coordinados y conocidos por todo el personal, no dependientes de una sola jefatura.</li>
-            </ul>
+    <!-- LISTADO DINÁMICO DE ARTÍCULOS -->
+    <section class="feed-section">
+      <div class="container">
+        <div class="feed-status-bar">
+          <span id="results-counter">Actualizando publicaciones...</span>
+        </div>
 
-            <div class="callout-box">
-              <strong>Criterio técnico en terreno</strong>
-              El error más frecuente es copiar matrices estandarizadas de otro rubro. Una MIPER bien diseñada simplifica la operación diaria y protege jurídicamente a la empresa ante accidentes o inspecciones.
-            </div>
-
-            <h2>3. Cómo ordenar la transición sin frenar la operación</h2>
-            <p>Para pymes y empresas medianas, el camino más eficiente comienza con un diagnóstico breve de brechas frente al D.S. N° 44, priorizando los riesgos críticos y actualizando gradualmente el RIOHS, los registros de capacitación y la coordinación con el organismo administrador (mutualidad).</p>
-
-            <div class="author-box">
-              <div class="author-info">
-                <img src="/images/Cristian1.jpeg"
-                     onerror="fixImg(this, 'Cristian1.jpeg')"
-                     alt="Cristian Andrés Olmedo Pimentel"
-                     class="author-avatar">
-                <div>
-                  <strong>Cristian Andrés Olmedo Pimentel</strong>
-                  <span>Ingeniero en Prevención de Riesgos · Registro SEREMI</span>
-                </div>
-              </div>
-              <a href="/contacto.html" class="btn btn-primary btn-sm">Consultar por adecuación D.S. 44 →</a>
-            </div>
+        <div class="articles-grid" id="articles-grid">
+          <div class="state-box">
+            <div class="loading-spinner" aria-hidden="true"></div>
+            <h3>Cargando publicaciones</h3>
+            <p style="margin-bottom: 0;">Consultando las últimas actualizaciones técnicas y normativas...</p>
           </div>
         </div>
       </div>
-    </article>
+    </section>
+
+    <!-- BLOQUE REDIRECCIÓN A CONTACTO -->
+    <section class="cta-banner">
+      <div class="container cta-banner-inner">
+        <div>
+          <h2>¿Necesitas aplicar alguna de estas normativas en tu empresa o condominio?</h2>
+          <p>Escríbenos para evaluar tu situación actual y definir un plan de trabajo claro y trazable.</p>
+        </div>
+        <a href="/contacto.html" class="btn btn-accent">Ir a Contacto →</a>
+      </div>
+    </section>
   </main>
 
   <!-- FOOTER UNIFORME -->
@@ -721,7 +952,7 @@
     </div>
   </footer>
 
-  <!-- WHATSAPP FLOTANTE -->
+  <!-- BOTÓN FLOTANTE DE WHATSAPP -->
   <a href="https://wa.me/56968788029?text=Hola%20Prevenci%C3%B3n%20Smart%2C%20quisiera%20consultar%20por%20una%20asesor%C3%ADa."
      class="whatsapp-float"
      target="_blank"
@@ -749,9 +980,27 @@
 
   <script>
     document.addEventListener('DOMContentLoaded', () => {
+      const GITHUB_OWNER = 'cristianolmedop-prevencion';
+      const GITHUB_REPO = 'prevencionderiesgos';
+      const GITHUB_BRANCH = 'main';
+      const VALID_FOLDERS = ['publicaciones', 'actualidad', 'articulos', 'noticias'];
+      const CACHE_LIST_KEY = 'ps_actualidad_articles_backup_v2';
+
+      // Archivos semilla conocidos en el dominio como respaldo si GitHub API tarda o el repo está temporalmente privado
+      const KNOWN_DOMAIN_FILES = [
+        'PUBLICACIONES/2026-12-13-decreto-44-en-condominios-preguntas-y-respuestas.html',
+        'PUBLICACIONES/DS44.html'
+      ];
+
+      let allArticles = [];
+      let activeCategory = 'ALL';
+      let searchQuery = '';
+
+      // Año dinámico
       const yearEl = document.getElementById('current-year');
       if (yearEl) yearEl.textContent = new Date().getFullYear();
 
+      // Menú móvil
       const menuToggle = document.getElementById('menu-toggle');
       const mainNav = document.getElementById('main-nav');
       if (menuToggle && mainNav) {
@@ -761,6 +1010,7 @@
         });
       }
 
+      // Modal Aviso de Privacidad
       const privacyModal = document.getElementById('privacy-modal');
       const openPrivacy = document.getElementById('open-privacy');
       const closePrivacy = document.getElementById('close-privacy');
@@ -770,6 +1020,453 @@
         privacyModal.addEventListener('click', (e) => {
           if (e.target === privacyModal) privacyModal.classList.remove('is-open');
         });
+      }
+
+      // Buscador en vivo
+      const searchInput = document.getElementById('search-input');
+      if (searchInput) {
+        searchInput.addEventListener('input', (e) => {
+          searchQuery = e.target.value.trim().toLowerCase();
+          renderizarArticulos();
+        });
+      }
+
+      // Iniciar carga automática
+      inicializarActualidad();
+
+      async function descubrirArchivosPublicaciones() {
+        // 1. Consulta directa y ligera a la carpeta PUBLICACIONES en GitHub API (sin headers extra para evitar preflight CORS)
+        try {
+          const contentsUrl = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/PUBLICACIONES`;
+          const res = await fetch(contentsUrl);
+          if (res.ok) {
+            const list = await res.json();
+            if (Array.isArray(list)) {
+              const found = list
+                .filter(item =>
+                  item.type === 'file' &&
+                  item.name.toLowerCase().endsWith('.html') &&
+                  !item.name.startsWith('_') &&
+                  item.name.toLowerCase() !== 'index.html'
+                )
+                .map(item => ({
+                  path: item.path,
+                  sha: item.sha || item.path,
+                  downloadUrl: item.download_url || ''
+                }));
+              if (found.length > 0) return found;
+            }
+          }
+        } catch (e) {}
+
+        // 2. Respaldo: Árbol completo del repositorio (por si creó subcarpetas o usó minúsculas publicaciones/)
+        try {
+          const treeUrl = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/git/trees/${GITHUB_BRANCH}?recursive=1`;
+          const resTree = await fetch(treeUrl);
+          if (resTree.ok) {
+            const data = await resTree.json();
+            const tree = Array.isArray(data.tree) ? data.tree : [];
+            const foundTree = tree
+              .filter((item) => {
+                if (item.type !== 'blob' || !item.path.toLowerCase().endsWith('.html')) return false;
+                const parts = item.path.split('/');
+                if (parts.length < 2) return false;
+                const folder = parts[0].toLowerCase();
+                const fileName = parts[parts.length - 1];
+                if (!VALID_FOLDERS.includes(folder)) return false;
+                if (fileName.startsWith('_') || fileName.toLowerCase() === 'index.html') return false;
+                return true;
+              })
+              .map(item => ({
+                path: item.path,
+                sha: item.sha || item.path,
+                downloadUrl: ''
+              }));
+            if (foundTree.length > 0) return foundTree;
+          }
+        } catch (e) {}
+
+        return null;
+      }
+
+      async function inicializarActualidad() {
+        let postFiles = await descubrirArchivosPublicaciones();
+
+        // 3. Si GitHub API falló (ej: repositorio en modo Privado o límite temporal), verificar archivos directamente en el propio dominio
+        if (!postFiles) {
+          const backup = leerRespaldoLista();
+          if (backup && backup.length > 0) {
+            allArticles = backup;
+            construirFiltrosCategorias(allArticles);
+            renderizarArticulos();
+            return;
+          }
+          postFiles = KNOWN_DOMAIN_FILES.map(p => ({ path: p, sha: '', downloadUrl: '' }));
+        }
+
+        if (postFiles.length === 0) {
+          allArticles = [];
+          guardarRespaldoLista([]);
+          construirFiltrosCategorias([]);
+          renderizarArticulos();
+          return;
+        }
+
+        const parsedArticles = await Promise.all(
+          postFiles.map((fileItem) => obtenerMetadatosArticulo(fileItem))
+        );
+
+        allArticles = parsedArticles
+          .filter(Boolean)
+          .sort((a, b) => {
+            if (b.timestamp !== a.timestamp) return b.timestamp - a.timestamp;
+            return a.fileName.localeCompare(b.fileName);
+          });
+
+        if (allArticles.length > 0) {
+          guardarRespaldoLista(allArticles);
+        }
+
+        construirFiltrosCategorias(allArticles);
+        renderizarArticulos();
+      }
+
+      async function obtenerMetadatosArticulo(fileItem) {
+        const shaCacheKey = fileItem.sha ? `ps_post_v2_${fileItem.sha}` : '';
+        if (shaCacheKey) {
+          try {
+            const cached = localStorage.getItem(shaCacheKey);
+            if (cached) return JSON.parse(cached);
+          } catch (e) {}
+        }
+
+        const encodedPath = fileItem.path.split('/').map(encodeURIComponent).join('/');
+        const siteUrl = `/${encodedPath}`;
+        const rawGithubUrl = fileItem.downloadUrl || `https://raw.githubusercontent.com/${GITHUB_OWNER}/${GITHUB_REPO}/${GITHUB_BRANCH}/${encodedPath}`;
+        const fileName = fileItem.path.split('/').pop();
+
+        let htmlText = '';
+        try {
+          const localRes = await fetch(siteUrl);
+          if (localRes.ok) {
+            htmlText = await localRes.text();
+          }
+        } catch (e) {}
+
+        if (!htmlText) {
+          try {
+            const rawRes = await fetch(rawGithubUrl);
+            if (rawRes.ok) htmlText = await rawRes.text();
+          } catch (e) {}
+        }
+
+        if (!htmlText) return null;
+
+        const doc = new DOMParser().parseFromString(htmlText, 'text/html');
+
+        // Evitar falso positivo si Cloudflare devolviera la portada en un 404 SPA
+        const isActualidadSelf = doc.querySelector('#articles-grid');
+        if (isActualidadSelf) return null;
+
+        // 1. Título
+        const metaTitle =
+          doc.querySelector('meta[name="post-title"]')?.getAttribute('content') ||
+          doc.querySelector('article h1, main h1, .article-header h1, h1')?.textContent ||
+          doc.querySelector('meta[property="og:title"]')?.getAttribute('content')?.split('|')[0] ||
+          doc.querySelector('title')?.textContent?.split('|')[0]?.split('·')[0] ||
+          formatearNombreArchivo(fileName);
+        const title = limpiarEspacios(metaTitle);
+
+        // 2. Resumen
+        let rawSummary =
+          doc.querySelector('meta[name="description"]')?.getAttribute('content') ||
+          doc.querySelector('meta[property="og:description"]')?.getAttribute('content') ||
+          doc.querySelector('.article-lead, .post-lead')?.textContent ||
+          '';
+
+        if (!rawSummary) {
+          const firstP = doc.querySelector('article p, main p, body p');
+          if (firstP) rawSummary = firstP.textContent;
+        }
+        const summary = truncarTexto(
+          limpiarEspacios(rawSummary) || 'Revisa el análisis técnico y los criterios normativos completos en esta publicación.',
+          175
+        );
+
+        // 3. Categoría
+        const rawCategory =
+          doc.querySelector('meta[name="category"]')?.getAttribute('content') ||
+          doc.querySelector('.article-category-badge, .post-category')?.textContent ||
+          inferirCategoria(title + ' ' + summary);
+        const category = limpiarEspacios(rawCategory) || 'Normativa Chile';
+
+        // 4. Fecha
+        const rawDate =
+          doc.querySelector('meta[name="date"]')?.getAttribute('content') ||
+          doc.querySelector('meta[property="article:published_time"]')?.getAttribute('content') ||
+          doc.querySelector('time[datetime]')?.getAttribute('datetime') ||
+          doc.querySelector('time')?.textContent ||
+          '';
+
+        let dateObj = parsearFechaFlexible(rawDate, fileName);
+        if (!dateObj) {
+          dateObj = await obtenerFechaCommitGithub(fileItem.path);
+        }
+
+        const timestamp = dateObj ? dateObj.getTime() : 0;
+        const dateFormatted = dateObj ? formatearFechaChile(dateObj) : 'Publicación Técnica';
+
+        // 5. Imagen destacada opcional (ignora logos y avatar de autor)
+        let imageUrl = doc.querySelector('meta[name="post-image"]')?.getAttribute('content')?.trim() || '';
+        if (!imageUrl) {
+          const contentImg = doc.querySelector('.article-cover-img, article .article-content img');
+          const candidateSrc = contentImg?.getAttribute('src')?.trim() || '';
+          if (candidateSrc && !/logo|cristian1/i.test(candidateSrc)) {
+            imageUrl = candidateSrc;
+          }
+        }
+
+        // 6. Tiempo de lectura
+        const contentNode = doc.querySelector('article, main') || doc.body;
+        const wordCount = limpiarEspacios(contentNode?.textContent || '').split(/\s+/).filter(Boolean).length;
+        const minutes = Math.max(1, Math.round(wordCount / 210));
+        const readingTime = `${minutes} min de lectura`;
+
+        const articleData = {
+          url: siteUrl,
+          fileName,
+          title,
+          summary,
+          category,
+          timestamp,
+          dateFormatted,
+          imageUrl,
+          readingTime
+        };
+
+        if (shaCacheKey) {
+          try {
+            localStorage.setItem(shaCacheKey, JSON.stringify(articleData));
+          } catch (e) {}
+        }
+
+        return articleData;
+      }
+
+      async function obtenerFechaCommitGithub(filePath) {
+        try {
+          const commitUrl = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/commits?path=${encodeURIComponent(filePath)}&per_page=1`;
+          const res = await fetch(commitUrl);
+          if (!res.ok) return null;
+          const commits = await res.json();
+          const iso = commits?.[0]?.commit?.committer?.date;
+          if (iso) {
+            const d = new Date(iso);
+            if (!isNaN(d.getTime())) return d;
+          }
+        } catch (e) {}
+        return null;
+      }
+
+      function construirFiltrosCategorias(articles) {
+        const container = document.getElementById('category-filters');
+        if (!container) return;
+
+        const categoriasUnicas = Array.from(new Set(articles.map(a => a.category))).sort((a, b) => a.localeCompare(b, 'es'));
+
+        let html = `<button type="button" class="filter-pill ${activeCategory === 'ALL' ? 'is-active' : ''}" data-category="ALL">Todas</button>`;
+        categoriasUnicas.forEach((cat) => {
+          const isAct = activeCategory === cat ? 'is-active' : '';
+          html += `<button type="button" class="filter-pill ${isAct}" data-category="${escaparHtml(cat)}">${escaparHtml(cat)}</button>`;
+        });
+
+        container.innerHTML = html;
+
+        container.querySelectorAll('.filter-pill').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeCategory = btn.getAttribute('data-category') || 'ALL';
+            container.querySelectorAll('.filter-pill').forEach(b => b.classList.remove('is-active'));
+            btn.classList.add('is-active');
+            renderizarArticulos();
+          });
+        });
+      }
+
+      function renderizarArticulos() {
+        const grid = document.getElementById('articles-grid');
+        const counter = document.getElementById('results-counter');
+        if (!grid) return;
+
+        if (allArticles.length === 0) {
+          if (counter) counter.textContent = 'Sección editorial';
+          grid.innerHTML = `
+            <div class="state-box">
+              <h3>Próximas publicaciones técnicas</h3>
+              <p>Estamos preparando nuevas guías prácticas sobre Decreto Supremo N° 44, seguridad en condominios (Ley 21.442) y protocolos MINSAL. Si requieres orientación normativa inmediata, contáctanos directamente.</p>
+              <a href="/contacto.html" class="btn btn-primary btn-sm">Realizar una consulta →</a>
+            </div>
+          `;
+          return;
+        }
+
+        const filtrados = allArticles.filter((art) => {
+          const matchCat = activeCategory === 'ALL' || art.category === activeCategory;
+          const matchSearch = !searchQuery ||
+            art.title.toLowerCase().includes(searchQuery) ||
+            art.summary.toLowerCase().includes(searchQuery) ||
+            art.category.toLowerCase().includes(searchQuery);
+          return matchCat && matchSearch;
+        });
+
+        if (counter) {
+          counter.textContent = filtrados.length === 1
+            ? 'Mostrando 1 publicación'
+            : `Mostrando ${filtrados.length} publicaciones`;
+        }
+
+        if (filtrados.length === 0) {
+          grid.innerHTML = `
+            <div class="state-box">
+              <h3>Sin coincidencias</h3>
+              <p style="margin-bottom: 0;">No encontramos publicaciones para tu filtro actual. Prueba con otro término o selecciona "Todas".</p>
+            </div>
+          `;
+          return;
+        }
+
+        grid.innerHTML = filtrados.map((art, idx) => {
+          const isLatest = idx === 0 && activeCategory === 'ALL' && !searchQuery;
+          const thumbHtml = art.imageUrl
+            ? `<a href="${escaparHtml(art.url)}" class="article-thumb" tabindex="-1" aria-hidden="true">
+                 <img src="${escaparHtml(art.imageUrl)}" alt="" loading="lazy" onerror="this.parentElement.style.display='none'">
+               </a>`
+            : '';
+
+          return `
+            <article class="article-card ${isLatest ? 'is-latest' : ''}">
+              ${thumbHtml}
+              <div class="article-body">
+                <div class="article-meta-top">
+                  <div>
+                    <span class="article-category">${escaparHtml(art.category)}</span>
+                    ${isLatest ? '<span class="latest-badge">Destacado</span>' : ''}
+                  </div>
+                  <span class="article-date">${escaparHtml(art.dateFormatted)}</span>
+                </div>
+
+                <h2><a href="${escaparHtml(art.url)}">${escaparHtml(art.title)}</a></h2>
+                <p class="article-summary">${escaparHtml(art.summary)}</p>
+
+                <div class="article-footer">
+                  <span class="reading-time">${escaparHtml(art.readingTime)}</span>
+                  <a href="${escaparHtml(art.url)}" class="read-more-link">Leer publicación →</a>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+
+      function parsearFechaFlexible(rawStr, filename) {
+        if (rawStr) {
+          const clean = rawStr.trim();
+          const isoMatch = clean.match(/^(\d{4})-(\d{2})-(\d{2})/);
+          if (isoMatch) {
+            const d = new Date(Date.UTC(Number(isoMatch[1]), Number(isoMatch[2]) - 1, Number(isoMatch[3]), 12, 0, 0));
+            if (!isNaN(d.getTime())) return d;
+          }
+          const dmyMatch = clean.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})/);
+          if (dmyMatch) {
+            const d = new Date(Date.UTC(Number(dmyMatch[3]), Number(dmyMatch[2]) - 1, Number(dmyMatch[1]), 12, 0, 0));
+            if (!isNaN(d.getTime())) return d;
+          }
+          const meses = { ene: 0, feb: 1, mar: 2, abr: 3, may: 4, jun: 5, jul: 6, ago: 7, sep: 8, oct: 9, nov: 10, dic: 11 };
+          const esMatch = clean.toLowerCase().match(/(\d{1,2})\s*(?:de\s*)?([a-záéíóú]{3})[a-z]*\s*(?:de\s*|del\s*)?(\d{4})/);
+          if (esMatch && meses[esMatch[2].slice(0, 3)] !== undefined) {
+            const d = new Date(Date.UTC(Number(esMatch[3]), meses[esMatch[2].slice(0, 3)], Number(esMatch[1]), 12, 0, 0));
+            if (!isNaN(d.getTime())) return d;
+          }
+          const parsed = new Date(clean);
+          if (!isNaN(parsed.getTime())) return parsed;
+        }
+
+        if (filename) {
+          const fnFull = filename.match(/^(\d{4})-(\d{2})-(\d{2})/);
+          if (fnFull) {
+            const d = new Date(Date.UTC(Number(fnFull[1]), Number(fnFull[2]) - 1, Number(fnFull[3]), 12, 0, 0));
+            if (!isNaN(d.getTime())) return d;
+          }
+          const fnYm = filename.match(/^(\d{4})-(\d{2})(?!\d)/);
+          if (fnYm) {
+            const d = new Date(Date.UTC(Number(fnYm[1]), Number(fnYm[2]) - 1, 1, 12, 0, 0));
+            if (!isNaN(d.getTime())) return d;
+          }
+        }
+        return null;
+      }
+
+      function formatearFechaChile(dateObj) {
+        try {
+          return new Intl.DateTimeFormat('es-CL', {
+            day: 'numeric',
+            month: 'short',
+            year: 'numeric',
+            timeZone: 'UTC'
+          }).format(dateObj);
+        } catch (e) {
+          return '';
+        }
+      }
+
+      function inferirCategoria(texto) {
+        const t = (texto || '').toLowerCase();
+        if (t.includes('44')) return 'Decreto Supremo N° 44';
+        if (t.includes('21.442') || t.includes('condominio') || t.includes('edificio')) return 'Condominios · Ley 21.442';
+        if (t.includes('karin') || t.includes('21.643')) return 'Ley Karin y RIOHS';
+        if (t.includes('minsal') || t.includes('ceal') || t.includes('prexor') || t.includes('tmert')) return 'Protocolos MINSAL';
+        if (t.includes('20.123') || t.includes('subcontrat')) return 'Subcontratación · Ley 20.123';
+        return 'Gestión Preventiva';
+      }
+
+      function formatearNombreArchivo(fileName) {
+        return fileName
+          .replace(/\.html$/i, '')
+          .replace(/^\d{4}-\d{2}(-\d{2})?-/, '')
+          .replace(/[-_]+/g, ' ')
+          .replace(/^\w/, c => c.toUpperCase());
+      }
+
+      function limpiarEspacios(str) {
+        return String(str || '').replace(/\s+/g, ' ').trim();
+      }
+
+      function truncarTexto(str, maxLen) {
+        if (str.length <= maxLen) return str;
+        return str.slice(0, maxLen).replace(/\s+\S*$/, '') + '…';
+      }
+
+      function escaparHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#039;');
+      }
+
+      function guardarRespaldoLista(lista) {
+        try {
+          localStorage.setItem(CACHE_LIST_KEY, JSON.stringify(lista));
+        } catch (e) {}
+      }
+
+      function leerRespaldoLista() {
+        try {
+          const raw = localStorage.getItem(CACHE_LIST_KEY);
+          return raw ? JSON.parse(raw) : null;
+        } catch (e) {
+          return null;
+        }
       }
     });
   </script>
